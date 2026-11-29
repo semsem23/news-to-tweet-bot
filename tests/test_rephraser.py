@@ -105,3 +105,42 @@ class TestComposeExpandedTweet:
         out = compose_expanded_tweet(story, char_budget=100)
         assert "Also reported" not in out
         assert len(out) <= 100
+
+
+class TestClaudeRephrase:
+    def _patch(self, monkeypatch, replies):
+        import sys, types
+        calls = []
+
+        class Block:
+            type = "text"
+            def __init__(self, t): self.text = t
+
+        class Messages:
+            def create(self, **kw):
+                calls.append(kw)
+                return types.SimpleNamespace(content=[Block(replies[min(len(calls) - 1, len(replies) - 1)])])
+
+        class Client:
+            def __init__(self, **kw): self.messages = Messages()
+
+        monkeypatch.setenv("ANTHROPIC_API_KEY", "k")
+        monkeypatch.setitem(sys.modules, "anthropic", types.SimpleNamespace(Anthropic=Client))
+        return calls
+
+    def test_fits_first_try(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        calls = self._patch(monkeypatch, ["Short tweet."])
+        assert rephrase_with_claude("H", 100, other_headlines=["Alt"]) == "Short tweet."
+        assert len(calls) == 1 and "Alt" in calls[0]["messages"][0]["content"]
+
+    def test_retries_once_when_too_long(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        calls = self._patch(monkeypatch, ["x" * 200, "ok"])
+        assert rephrase_with_claude("H", 100) == "ok"
+        assert len(calls) == 2
+
+    def test_none_when_still_too_long(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        self._patch(monkeypatch, ["x" * 200])
+        assert rephrase_with_claude("H", 100) is None

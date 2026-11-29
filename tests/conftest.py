@@ -14,4 +14,6 @@ def isolate_trend_history(tmp_path, monkeypatch):
     real data/trend_history.json, leaking state between test runs and
     polluting the repo's data directory.
     """
+    # Never touch the real Supabase DB from tests (config loads .env).
+    monkeypatch.delenv("SUPABASE_DB_URL", raising=False)
     monkeypatch.setattr(momentum, "TREND_HISTORY_PATH", tmp_path / "trend_history.json")

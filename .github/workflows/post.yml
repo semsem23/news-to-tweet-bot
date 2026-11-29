@@ -1,8 +1,11 @@
 name: Post tweet (every 3 hours)
 
-# MANUAL ONLY for now: no cron. Run it from the Actions tab and choose the branch
-# feature/collect-3h-post-supabase (main's code has no --collect / Supabase yet).
 on:
+  schedule:
+    # 00,03,...,21 UTC, 5 minutes past the hour (off the congested :00).
+    # GitHub may delay runs; POST_MIN_INTERVAL_MINUTES in bot/config.py guards
+    # against two posts landing too close together.
+    - cron: "5 0,3,6,9,12,15,18,21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

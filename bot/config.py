@@ -297,7 +297,7 @@ ALT_HEADLINE_MAX_SIMILARITY = 0.6
 
 # Optional paid rephrasing via the Anthropic API. Only used when
 # ANTHROPIC_API_KEY is set; otherwise the free composer runs.
-ANTHROPIC_MODEL = "claude-haiku-4-5-20251001"
+ANTHROPIC_MODEL = "claude-haiku-5-5"
 
 # --------------------------------------------------------------------------
 # Headline Filters
@@ -315,9 +315,9 @@ QUESTION_START_WORDS = {
 # Posting
 # --------------------------------------------------------------------------
 
-# Minimum time between posts. The workflow's cron is scheduled to run every
-# 60 minutes already; this gate is a safety net against cron jitter/overlap.
-POST_MIN_INTERVAL_MINUTES = 60
+# Minimum time between posts. The post workflow runs every 3 hours; this gate
+# (3h minus a jitter allowance) is a safety net against delayed/overlapping runs.
+POST_MIN_INTERVAL_MINUTES = 170
 
 # How far back to look when checking for duplicates. Should comfortably
 # exceed the posting interval so a story that trends across several

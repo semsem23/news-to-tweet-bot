@@ -1,8 +1,10 @@
 name: Collect news (hourly)
 
-# MANUAL ONLY for now: no cron. Run it from the Actions tab and choose the branch
-# feature/collect-3h-post-supabase (main's code has no --collect / Supabase yet).
 on:
+  schedule:
+    # The 16 hours (UTC) that do NOT post. Posting hours (0,3,6,...,21) are
+    # handled by post.yml, which also fetches and ranks fresh.
+    - cron: "5 1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23 * * *"
   workflow_dispatch:
 
 # Shared with post.yml so the two never run at once (they both write state).

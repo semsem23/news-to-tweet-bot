@@ -13,7 +13,7 @@ import sys
 from datetime import datetime
 
 from .config import PARIS_TZ, log
-from .pipeline import run_cycle
+from .pipeline import collect_cycle, run_cycle
 from .poster import build_x_client
 
 
@@ -52,6 +52,10 @@ def main() -> None:
         help="Run a single cycle and exit (used by GitHub Actions / cron / systemd).",
     )
     parser.add_argument(
+        "--collect", action="store_true",
+        help="Fetch + rank + record momentum only; never posts, needs no X credentials.",
+    )
+    parser.add_argument(
         "--dry-run", action="store_true",
         help="Run the full pipeline but do not actually post to X.",
     )
@@ -60,6 +64,10 @@ def main() -> None:
         help="When starting the local scheduler, wait for the next hour mark instead of posting right away.",
     )
     args = parser.parse_args()
+
+    if args.collect:
+        collect_cycle()
+        return
 
     try:
         client = build_x_client()
