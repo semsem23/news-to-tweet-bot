@@ -1,0 +1,67 @@
+name: Post tweet (every 3 hours)
+
+on:
+  schedule:
+    # 00,03,...,21 UTC, 5 minutes past the hour (off the congested :00).
+    # GitHub may delay runs; POST_MIN_INTERVAL_MINUTES in bot/config.py guards
+    # against two posts landing too close together.
+    - cron: "5 0,3,6,9,12,15,18,21 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (compose but do not post)"
+        type: boolean
+        default: false
+
+# Shared with collect.yml; also stops overlapping posts racing on history.
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write  # commit posted_history.json / posted_analytics.jsonl back
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Rank, dedup, compose (Haiku) and post
+        env:
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          # Haiku rephrasing; leave unset to use the free composer:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            python main.py --once --dry-run
+          else
+            python main.py --once
+          fi
+
+      - name: Persist posted history
+        # Runners are ephemeral: without this commit, dedup history resets.
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          if git diff --cached --quiet; then
+            echo "No history changes to commit (nothing was posted this cycle)."
+          else
+            git commit -m "chore: update posted history [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
