@@ -20,3 +20,6 @@ googlenewsdecoder>=0.1.6
 # here: its entity-density signal requires downloading a separate model,
 # which would slow down and add a network dependency to every hourly run.
 vaderSentiment>=3.3
+
+# Optional — Supabase state store (only used when SUPABASE_DB_URL is set)
+psycopg2-binary>=2.9

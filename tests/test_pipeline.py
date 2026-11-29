@@ -9,7 +9,7 @@ from bot.pipeline import run_cycle
 
 class TestIntervalGate:
     def test_interval_gate_skips_recent_post(self):
-        """If last post was <60 min ago, cycle should skip during non-dry-run."""
+        """If last post was inside the interval gate, cycle should skip during non-dry-run."""
         client = MagicMock()
         now_utc = datetime.now(timezone.utc)
         recent_post_time = now_utc - timedelta(minutes=30)
@@ -32,10 +32,10 @@ class TestIntervalGate:
                     mock_fetch.assert_not_called()
 
     def test_interval_gate_allows_old_post(self):
-        """If last post was >60 min ago, cycle should proceed."""
+        """If last post was past the interval gate, cycle should proceed."""
         client = MagicMock()
         now_utc = datetime.now(timezone.utc)
-        old_post_time = now_utc - timedelta(minutes=120)
+        old_post_time = now_utc - timedelta(minutes=200)
 
         old_entry = PostedEntry(
             link="https://example.com/old",
@@ -98,3 +98,10 @@ class TestIntervalGate:
 
                         # fetch_all_feeds SHOULD be called (no history to gate on)
                         mock_fetch.assert_called_once()
+
+
+class TestCollect:
+    def test_collect_never_posts_or_needs_client(self):
+        from bot.pipeline import collect_cycle
+        with patch("bot.pipeline.fetcher.fetch_all_feeds", side_effect=RuntimeError("x")):
+            collect_cycle()  # no client argument, must not raise

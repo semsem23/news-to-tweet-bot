@@ -1,19 +1,23 @@
-name: Tweet hourly
+name: News bot (collect hourly, post every 3h)
 
 on:
   schedule:
-    # Every hour, offset 5 minutes past the hour (UTC — GitHub Actions cron
-    # is always UTC) rather than on the hour, since :00 is the most
-    # congested minute for GitHub Actions' scheduler and gets delayed most
-    # under load.
-    # NOTE: GitHub does not guarantee exact timing; scheduled runs can be
-    # delayed by several minutes (occasionally more) under load. The
-    # 60-minute interval gate in pipeline.py is a safety net against that
-    # jitter (e.g. two runs landing close together after a delay).
-    - cron: "5 * * * *"
+    # POST every 3 hours (UTC), 5 minutes past the hour: fetch -> rank (using
+    # the hourly momentum history) -> dedup -> Haiku compose -> post.
+    - cron: "5 0,3,6,9,12,15,18,21 * * *"
+    # COLLECT on the other 16 hours: fetch + rank + record momentum only.
+    # Never posts, needs no X credentials.
+    - cron: "5 1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23 * * *"
+    # NOTE: GitHub does not guarantee exact timing. The interval gate in
+    # pipeline.py (POST_MIN_INTERVAL_MINUTES) guards against delayed runs.
   # Manual trigger button in the Actions tab, for testing.
   workflow_dispatch:
     inputs:
+      mode:
+        description: "post or collect"
+        type: choice
+        options: [post, collect]
+        default: post
       dry_run:
         description: "Dry run (compose but do not post)"
         type: boolean
@@ -46,16 +50,30 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run bot (single cycle)
+      - name: Run bot
         env:
           X_API_KEY: ${{ secrets.X_API_KEY }}
           X_API_SECRET: ${{ secrets.X_API_SECRET }}
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
-          # Optional — leave the secret unset to use the free composer:
+          # Haiku rephrasing; leave unset to use the free composer:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Supabase state store (use the IPv4 *pooler* URL — runners have no IPv6):
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ github.event.inputs.mode }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
-          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+          # Scheduled runs: the 3-hourly cron posts, the other cron collects.
+          if [ -n "$SCHEDULE" ]; then
+            case "$SCHEDULE" in
+              "5 0,3,"*) MODE=post ;;
+              *) MODE=collect ;;
+            esac
+          fi
+          if [ "$MODE" = "collect" ]; then
+            python main.py --collect
+          elif [ "$DRY_RUN" = "true" ]; then
             python main.py --once --dry-run
           else
             python main.py --once
@@ -77,7 +95,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "No history changes to commit (nothing was posted this cycle)."
           else
-            git commit -m "chore: update posted history [skip ci]"
+            git commit -m "chore: update bot data [skip ci]"
             # Rebase in case another workflow/manual commit landed meanwhile.
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"

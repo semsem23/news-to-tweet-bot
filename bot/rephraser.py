@@ -167,15 +167,35 @@ into a single punchy, journalistic tweet.
 
 Rules:
 - Active voice, present tense where natural, no filler words.
-- Convey urgency/trending tone without sensationalizing or adding facts not in the headline.
-- Do NOT invent details, numbers, or quotes that aren't in the source headline.
+- Convey urgency/trending tone without sensationalizing or adding facts not in the headline(s) provided.
+- Do NOT invent details, numbers, or quotes that aren't in the source headline(s).
 - No hashtags unless one obvious topical tag adds real value (max one).
 - No more than one emoji, and only if it fits naturally — often none is best.
 - Output ONLY the tweet text, nothing else (no quotes, no preamble, no explanation).
 - Hard limit: {char_budget} characters, including any hashtag/emoji."""
 
 
-def rephrase_with_claude(title: str, char_budget: int, is_breaking: bool = True) -> Optional[str]:
+def _call_claude(client, system_prompt: str, user_content: str) -> Optional[str]:
+    response = client.messages.create(
+        model=ANTHROPIC_MODEL,
+        max_tokens=160,
+        system=system_prompt,
+        messages=[{"role": "user", "content": user_content}],
+    )
+    text_blocks = [b.text for b in response.content if getattr(b, "type", "") == "text"]
+    return "".join(text_blocks).strip().strip('"') or None
+
+
+def rephrase_with_claude(
+    title: str,
+    char_budget: int,
+    is_breaking: bool = True,
+    other_headlines: Optional[list[str]] = None,
+) -> Optional[str]:
+    """Journalistic rewrite via Haiku. Returns None (caller falls back to the
+    free composer) on any failure or if the result can't be made to fit
+    `char_budget` as X counts it. One retry is spent on an over-length draft.
+    """
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
         return None
@@ -193,17 +213,29 @@ def rephrase_with_claude(title: str, char_budget: int, is_breaking: bool = True)
             "now', or 'moments ago'."
         )
 
+    user_content = f"Headline: {title}"
+    if other_headlines:
+        user_content += (
+            "\n\nHow other outlets covered the same story (context only — "
+            "use facts that appear in these headlines, nothing else):\n"
+            + "\n".join(f"- {h}" for h in other_headlines)
+        )
+
     try:
         client = anthropic.Anthropic(api_key=api_key)
-        response = client.messages.create(
-            model=ANTHROPIC_MODEL,
-            max_tokens=120,
-            system=system_prompt,
-            messages=[{"role": "user", "content": f"Headline: {title}"}],
-        )
-        text_blocks = [b.text for b in response.content if getattr(b, "type", "") == "text"]
-        tweet = "".join(text_blocks).strip().strip('"')
-        return tweet or None
+        tweet = _call_claude(client, system_prompt, user_content)
+        if tweet and twitter_weighted_length(tweet) > char_budget:
+            tweet = _call_claude(
+                client,
+                system_prompt,
+                user_content
+                + f"\n\nYour draft was too long ({twitter_weighted_length(tweet)} chars):\n{tweet}\n"
+                f"Rewrite it to at most {char_budget} characters.",
+            )
+        if tweet and twitter_weighted_length(tweet) <= char_budget:
+            return tweet
+        print("WARNING: Claude draft over budget after retry; falling back to rule-based.", file=sys.stderr)
+        return None
     except Exception as exc:  # noqa: BLE001 — degrade, never crash the cycle
         print(f"WARNING: Claude rephrase failed ({exc}); falling back to rule-based.", file=sys.stderr)
         return None
@@ -217,7 +249,12 @@ def rephrase_with_claude(title: str, char_budget: int, is_breaking: bool = True)
 def build_tweet(story: RankedStory) -> str:
     char_budget = TWEET_MAX_CHARS - (T_CO_LINK_LENGTH if INCLUDE_LINK else 0)
 
-    tweet_body = rephrase_with_claude(story.title, char_budget, is_breaking=story.is_breaking)
+    others = [
+        h["title"] for h in story.cluster_headlines[1:4] if h["source"] != story.source
+    ]
+    tweet_body = rephrase_with_claude(
+        story.title, char_budget, is_breaking=story.is_breaking, other_headlines=others
+    )
     if tweet_body is None:
         tweet_body = compose_expanded_tweet(story, char_budget)
 

@@ -1,4 +1,4 @@
-"""One full cycle: fetch -> rank -> dedupe -> compose -> post -> record."""
+"""Cycles: collect (hourly snapshot) and run_cycle (rank -> dedupe -> compose -> post -> record)."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 
 import tweepy
 
-from . import fetcher, history, ranker, rephraser, trend_scoring
+from . import fetcher, history, ranker, rephraser, store, trend_scoring
 from .config import (
     DEDUP_LOOKBACK_HOURS,
     ENABLE_TREND_SCORING,
@@ -21,36 +21,20 @@ from .models import PostedEntry
 from datetime import timedelta
 
 
-def run_cycle(client: tweepy.Client, dry_run: bool = False) -> None:
-    log.info("=== Cycle start ===")
+def _fetch_and_rank(now: datetime) -> list | None:
+    """Fetch every feed, filter, cluster and rank.
 
-    now = datetime.now(timezone.utc)
-
-    # Check 60-minute posting interval gate (skip if less than POST_MIN_INTERVAL_MINUTES since last post)
-    if not dry_run:
-        posted = history.load_history()
-        posted = history.prune_history(posted, now)
-        if posted:
-            last_post = max(posted, key=lambda e: e.posted_at)
-            last_posted_time = datetime.fromisoformat(last_post.posted_at)
-            time_since_last = now - last_posted_time
-            min_interval = timedelta(minutes=POST_MIN_INTERVAL_MINUTES)
-            if time_since_last < min_interval:
-                remaining = min_interval - time_since_last
-                log.info(
-                    "Interval gate: last post was %.1f min ago; "
-                    "need %.1f more min before next post. Skipping this cycle.",
-                    time_since_last.total_seconds() / 60,
-                    remaining.total_seconds() / 60,
-                )
-                return
-
+    Ranking also records this cycle's momentum buckets (bot/momentum.py ->
+    data/trend_history.json), which is what makes hourly collection useful:
+    the 3-hourly post cycle ranks against a time series, not one snapshot.
+    Returns None when there is nothing to rank.
+    """
     # Fetch all feeds
     try:
         feeds_dict = fetcher.fetch_all_feeds()
     except RuntimeError as exc:
         log.error("All feeds failed to fetch: %s. Skipping this cycle.", exc)
-        return
+        return None
 
     # Parse entries from each feed, tagged with feed name
     articles_by_feed: dict[str, list] = {}
@@ -65,7 +49,7 @@ def run_cycle(client: tweepy.Client, dry_run: bool = False) -> None:
 
     if not all_articles:
         log.warning("No articles returned from feeds this cycle; skipping.")
-        return
+        return None
 
     # Apply headline filters
     filtered_articles = []
@@ -85,14 +69,15 @@ def run_cycle(client: tweepy.Client, dry_run: bool = False) -> None:
 
     if not filtered_articles:
         log.warning("All articles were filtered out; nothing to rank.")
-        return
+        return None
 
     articles = [a.to_dict() for a in filtered_articles]
+    store.save_snapshot(articles)
 
     ranked = ranker.rank_articles(articles, top_n=TOP_N)
     if not ranked:
         log.warning("Ranking produced no candidates this cycle; skipping.")
-        return
+        return None
 
     # Shadow mode: every candidate gets a trend_score on every cycle, whether
     # or not ENABLE_TREND_SCORING is on, so the value that ends up in the
@@ -109,6 +94,49 @@ def run_cycle(client: tweepy.Client, dry_run: bool = False) -> None:
                  s.score, s.age_hours,
                  s.score_breakdown.get("momentum", 0.0),
                  s.score_breakdown.get("trend_score", 0.0), s.title[:70])
+
+    return ranked
+
+
+def collect_cycle() -> None:
+    """Hourly snapshot: fetch + rank + record momentum. Never posts.
+
+    Needs no X credentials. Run hourly between the 3-hourly post cycles.
+    """
+    log.info("=== Collect start ===")
+    ranked = _fetch_and_rank(datetime.now(timezone.utc))
+    if ranked is not None:
+        log.info("Collected snapshot; top story: %s", ranked[0].title[:80])
+    log.info("=== Collect complete ===")
+
+
+def run_cycle(client: tweepy.Client, dry_run: bool = False) -> None:
+    log.info("=== Cycle start ===")
+
+    now = datetime.now(timezone.utc)
+
+    # Posting interval gate (skip if less than POST_MIN_INTERVAL_MINUTES since last post)
+    if not dry_run:
+        posted = history.load_history()
+        posted = history.prune_history(posted, now)
+        if posted:
+            last_post = max(posted, key=lambda e: e.posted_at)
+            last_posted_time = datetime.fromisoformat(last_post.posted_at)
+            time_since_last = now - last_posted_time
+            min_interval = timedelta(minutes=POST_MIN_INTERVAL_MINUTES)
+            if time_since_last < min_interval:
+                remaining = min_interval - time_since_last
+                log.info(
+                    "Interval gate: last post was %.1f min ago; "
+                    "need %.1f more min before next post. Skipping this cycle.",
+                    time_since_last.total_seconds() / 60,
+                    remaining.total_seconds() / 60,
+                )
+                return
+
+    ranked = _fetch_and_rank(now)
+    if ranked is None:
+        return
 
     posted = history.prune_history(history.load_history(), now)
 

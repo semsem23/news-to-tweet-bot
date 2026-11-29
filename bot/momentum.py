@@ -45,6 +45,7 @@ from .config import (
     TREND_HISTORY_PATH,
     log,
 )
+from . import store
 from .models import RankedStory
 
 _HOUR_FORMAT = "%Y-%m-%dT%H:00"
@@ -59,6 +60,9 @@ def _bucket_time(hour_iso: str) -> datetime:
 
 
 def load_trend_history() -> list[dict]:
+    db_entries = store.load_momentum()
+    if db_entries is not None:
+        return db_entries
     if not TREND_HISTORY_PATH.exists():
         return []
     try:
@@ -70,6 +74,8 @@ def load_trend_history() -> list[dict]:
 
 
 def save_trend_history(entries: list[dict]) -> None:
+    if store.save_momentum(entries):
+        return
     TREND_HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
     with TREND_HISTORY_PATH.open("w", encoding="utf-8") as f:
         json.dump(entries, f, ensure_ascii=False, indent=2)
