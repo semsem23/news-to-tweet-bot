@@ -1,0 +1,47 @@
+name: Collect news (hourly)
+
+# MANUAL ONLY for now: no cron. Run it from the Actions tab and choose the branch
+# feature/collect-3h-post-supabase (main's code has no --collect / Supabase yet).
+on:
+  workflow_dispatch:
+
+# Shared with post.yml so the two never run at once (they both write state).
+concurrency:
+  group: news-bot
+  cancel-in-progress: false
+
+permissions:
+  contents: write  # only used by the JSON fallback commit below
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Collect (fetch + rank + record momentum; never posts)
+        env:
+          # Use the IPv4 pooler URL (postgres.<ref> user); runners have no IPv6.
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: python main.py --collect
+
+      - name: Persist data (only if the Supabase fallback wrote JSON files)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "chore: update bot data [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
