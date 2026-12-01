@@ -105,6 +105,19 @@ TREND_MAX_LEAD_AGE_HOURS = 6.0
 # already decided, so this can never undermine that freshness guarantee.
 ENABLE_TREND_SCORING = False
 
+# Trend lead: let the trend score outrank freshness for the #1 slot.
+# Among candidates no older than TREND_LEAD_MAX_AGE_HOURS, the story with the
+# highest (score + TREND_LEAD_WEIGHT * trend_score) leads, so a viral-type
+# headline (violence, live coverage, strong sentiment) beats a fresher but
+# bland one. With the weight at 1.0 the trend score (range ~0.25-1.25)
+# dominates the composite (range ~0.8-0.95); the composite still decides when
+# trend scores are tied. Stories older than the cap keep their original order
+# behind the eligible ones. Set TREND_LEAD_ENABLED = False to restore the
+# freshness-first behavior.
+TREND_LEAD_ENABLED = True
+TREND_LEAD_WEIGHT = 1.0
+TREND_LEAD_MAX_AGE_HOURS = 6.0
+
 # --------------------------------------------------------------------------
 # Momentum (cross-source count + spike detection, bot/momentum.py)
 # --------------------------------------------------------------------------

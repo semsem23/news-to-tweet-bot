@@ -311,3 +311,38 @@ class TestAnalyticsLog:
 
 		assert history_module.prune_history([entry], datetime.now(timezone.utc)) == []
 		assert len(log_path.read_text(encoding="utf-8").strip().splitlines()) == 1
+
+
+class TestLeadByTrend:
+	def _s(self, title, score, age):
+		s = make_story(title, hours_ago=age)
+		s.score = score
+		return s
+
+	def test_viral_story_beats_fresher_bland_one(self):
+		from bot.trend_scoring import lead_by_trend
+		bland = self._s("Coalition deal reached after weeks of talks", 0.9287, 1.5)
+		viral = self._s("Extremists attack churches, wounded in deadly assault", 0.9075, 2.4)
+		result = lead_by_trend([bland, viral])
+		assert result[0] is viral
+
+	def test_composite_decides_when_trend_ties(self):
+		from bot.trend_scoring import lead_by_trend
+		a = self._s("Calm headline about trade talks", 0.90, 3.0)
+		b = self._s("Another calm headline about budgets", 0.95, 2.0)
+		assert lead_by_trend([a, b])[0] is b
+
+	def test_stale_story_never_leads(self):
+		from bot.trend_scoring import lead_by_trend
+		fresh = self._s("Calm headline about trade talks", 0.80, 1.0)
+		stale_viral = self._s("Deadly bombing kills dozens in attack", 0.95, 9.0)
+		result = lead_by_trend([stale_viral, fresh])
+		assert result[0] is fresh and result[1] is stale_viral
+
+	def test_disabled_keeps_order(self, monkeypatch):
+		from bot import config
+		from bot.trend_scoring import lead_by_trend
+		monkeypatch.setattr(config, "TREND_LEAD_ENABLED", False)
+		a = self._s("Calm headline about trade talks", 0.9, 1.0)
+		b = self._s("Deadly bombing kills dozens in attack", 0.8, 2.0)
+		assert lead_by_trend([a, b]) == [a, b]
