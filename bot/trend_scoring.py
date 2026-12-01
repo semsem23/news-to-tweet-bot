@@ -189,3 +189,25 @@ def apply_trend_scoring(ranked: list[RankedStory]) -> list[RankedStory]:
     tail.sort(key=lambda s: s.score_breakdown.get("trend_score", 0.0), reverse=True)
 
     return [head] + tail
+
+
+def lead_by_trend(ranked: list[RankedStory]) -> list[RankedStory]:
+    """Put the highest trend-weighted story first, overriding freshness order.
+
+    Eligible = younger than TREND_LEAD_MAX_AGE_HOURS. Eligible stories are
+    sorted by score + TREND_LEAD_WEIGHT * trend_score (descending); anything
+    older follows in its original order, so the dedup fallback still has
+    candidates when every eligible story was already posted.
+    """
+    if len(ranked) <= 1 or not config.TREND_LEAD_ENABLED:
+        return ranked
+
+    annotate_trend_scores(ranked)
+
+    def combined(story: RankedStory) -> float:
+        return story.score + config.TREND_LEAD_WEIGHT * story.score_breakdown.get("trend_score", 0.0)
+
+    eligible = [s for s in ranked if s.age_hours <= config.TREND_LEAD_MAX_AGE_HOURS]
+    rest = [s for s in ranked if s.age_hours > config.TREND_LEAD_MAX_AGE_HOURS]
+    eligible.sort(key=combined, reverse=True)
+    return eligible + rest

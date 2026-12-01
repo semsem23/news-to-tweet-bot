@@ -88,6 +88,9 @@ def _fetch_and_rank(now: datetime) -> list | None:
     if ENABLE_TREND_SCORING:
         ranked = trend_scoring.apply_trend_scoring(ranked)
 
+    # Trend lead: a higher trend-score story may lead over a fresher one.
+    ranked = trend_scoring.lead_by_trend(ranked)
+
     # Log top 5 candidates with momentum breakdown for verification
     for s in ranked[:5]:
         log.info("cand score=%.4f age=%.2fh mom=%.3f trend=%.3f | %s",
