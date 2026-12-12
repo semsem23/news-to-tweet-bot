@@ -197,12 +197,20 @@ def _too_similar(draft: str, title: str) -> bool:
 
 
 def _call_claude(client, system_prompt: str, user_content: str) -> Optional[str]:
+    # Haiku 5.5 thinks by default and thinking tokens count against max_tokens,
+    # which truncated tweets mid-sentence ("Serbia has decl"). A short rewrite
+    # needs no reasoning, so thinking is off (allowed at effort <= high).
     response = client.messages.create(
         model=ANTHROPIC_MODEL,
-        max_tokens=220,
+        max_tokens=600,
+        thinking={"type": "disabled"},
         system=system_prompt,
         messages=[{"role": "user", "content": user_content}],
     )
+    if response.stop_reason != "end_turn":
+        # max_tokens / refusal / anything else: the text may be cut off. Never post it.
+        print(f"WARNING: Claude stopped with {response.stop_reason!r}; discarding draft.", file=sys.stderr)
+        return None
     text_blocks = [b.text for b in response.content if getattr(b, "type", "") == "text"]
     return "".join(text_blocks).strip().strip('"') or None
 
