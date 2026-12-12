@@ -119,7 +119,7 @@ class TestClaudeRephrase:
         class Messages:
             def create(self, **kw):
                 calls.append(kw)
-                return types.SimpleNamespace(content=[Block(replies[min(len(calls) - 1, len(replies) - 1)])])
+                return types.SimpleNamespace(stop_reason="end_turn", content=[Block(replies[min(len(calls) - 1, len(replies) - 1)])])
 
         class Client:
             def __init__(self, **kw): self.messages = Messages()
@@ -144,3 +144,41 @@ class TestClaudeRephrase:
         from bot.rephraser import rephrase_with_claude
         self._patch(monkeypatch, ["x" * 200])
         assert rephrase_with_claude("H", 100) is None
+
+    def test_retries_when_draft_just_copies_headline(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        calls = self._patch(monkeypatch, ["Storm floods Port Alder, leaving 4 dead.", "Four people died as a storm flooded Port Alder."])
+        out = rephrase_with_claude("Storm floods Port Alder, leaving 4 dead", 200)
+        assert out == "Four people died as a storm flooded Port Alder."
+        assert len(calls) == 2
+        assert "almost identical" in calls[1]["messages"][0]["content"]
+
+    def test_keeps_copy_if_retry_unavailable_but_valid(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        self._patch(monkeypatch, ["Storm floods Port Alder, leaving 4 dead."])
+        assert rephrase_with_claude("Storm floods Port Alder, leaving 4 dead", 200) is not None
+
+    def test_truncated_response_is_discarded(self, monkeypatch):
+        import sys, types
+        from bot.rephraser import rephrase_with_claude
+
+        class Block:
+            type = "text"
+            text = "Serbia has decl"
+
+        class Client:
+            def __init__(self, **kw):
+                self.messages = types.SimpleNamespace(
+                    create=lambda **kw: types.SimpleNamespace(stop_reason="max_tokens", content=[Block()])
+                )
+
+        monkeypatch.setenv("ANTHROPIC_API_KEY", "k")
+        monkeypatch.setitem(sys.modules, "anthropic", types.SimpleNamespace(Anthropic=Client))
+        assert rephrase_with_claude("Some headline", 200) is None
+
+    def test_thinking_disabled_and_roomy_max_tokens(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        calls = self._patch(monkeypatch, ["A fresh rewrite of the story."])
+        rephrase_with_claude("Some other headline", 200)
+        assert calls[0]["thinking"] == {"type": "disabled"}
+        assert calls[0]["max_tokens"] >= 400
