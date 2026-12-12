@@ -162,23 +162,44 @@ def compose_expanded_tweet(story: RankedStory, char_budget: int) -> str:
 # Optional paid path: Anthropic API
 # --------------------------------------------------------------------------
 
-REPHRASE_SYSTEM_PROMPT = """You are a news-desk social media editor. Rewrite the given headline \
-into a single punchy, journalistic tweet.
+REPHRASE_SYSTEM_PROMPT = """You are a wire-service news editor writing a tweet. Turn the given \
+headline into a short, original news post that reads like journalism, not like a copied headline.
 
-Rules:
-- Active voice, present tense where natural, no filler words.
-- Convey urgency/trending tone without sensationalizing or adding facts not in the headline(s) provided.
-- Do NOT invent details, numbers, or quotes that aren't in the source headline(s).
-- No hashtags unless one obvious topical tag adds real value (max one).
-- No more than one emoji, and only if it fits naturally — often none is best.
-- Output ONLY the tweet text, nothing else (no quotes, no preamble, no explanation).
-- Hard limit: {char_budget} characters, including any hashtag/emoji."""
+How to write it:
+- Lead with the single most important fact (who did what), in active voice.
+- Add one line of context ONLY if it appears in the headlines provided. Two short sentences \
+are ideal when context exists; one sentence otherwise.
+- Do NOT copy the headline verbatim or just add a period. Change the sentence structure and \
+word choice while keeping every fact exactly.
+- Neutral, precise tone. No clickbait, no sensational adjectives, no rhetorical questions.
+- Never invent details, numbers, names, causes or quotes that are not in the headlines provided.
+- Use numerals as given. Keep names spelled exactly as in the source.
+- No hashtags unless one obvious topical tag adds real value (max one). No emoji unless it fits \
+naturally (usually none).
+- Output ONLY the tweet text: no quotes, no preamble, no explanation.
+- Hard limit: {char_budget} characters including spaces. Aim for 150-{char_budget} characters \
+when there is context to add, shorter otherwise.
+
+Example (invented, for style only; never reuse its facts)
+Headline: Storm floods Port Alder, leaving 4 dead and thousands without power
+Other outlets: Port Alder declares emergency as river bursts banks; Rescuers search flooded streets in Port Alder
+Tweet: Four people have died after a storm flooded Port Alder, cutting power to thousands of homes. The city has declared an emergency as rescuers search the submerged streets."""
+
+
+def _too_similar(draft: str, title: str) -> bool:
+    """True when the draft is essentially the original headline again."""
+    from difflib import SequenceMatcher
+
+    def norm(t: str) -> str:
+        return re.sub(r"[^a-z0-9 ]", "", t.lower()).strip()
+
+    return SequenceMatcher(None, norm(draft), norm(title)).ratio() >= 0.9
 
 
 def _call_claude(client, system_prompt: str, user_content: str) -> Optional[str]:
     response = client.messages.create(
         model=ANTHROPIC_MODEL,
-        max_tokens=160,
+        max_tokens=220,
         system=system_prompt,
         messages=[{"role": "user", "content": user_content}],
     )
@@ -216,7 +237,7 @@ def rephrase_with_claude(
     user_content = f"Headline: {title}"
     if other_headlines:
         user_content += (
-            "\n\nHow other outlets covered the same story (context only — "
+            "\n\nOther outlets (context only — "
             "use facts that appear in these headlines, nothing else):\n"
             + "\n".join(f"- {h}" for h in other_headlines)
         )
@@ -224,14 +245,25 @@ def rephrase_with_claude(
     try:
         client = anthropic.Anthropic(api_key=api_key)
         tweet = _call_claude(client, system_prompt, user_content)
+        problem = None
         if tweet and twitter_weighted_length(tweet) > char_budget:
-            tweet = _call_claude(
+            problem = (
+                f"Your draft was too long ({twitter_weighted_length(tweet)} chars). "
+                f"Rewrite it to at most {char_budget} characters."
+            )
+        elif tweet and _too_similar(tweet, title):
+            problem = (
+                "Your draft is almost identical to the original headline. Rewrite it "
+                "with a different sentence structure and word choice, keeping every fact."
+            )
+        if problem:
+            retry = _call_claude(
                 client,
                 system_prompt,
-                user_content
-                + f"\n\nYour draft was too long ({twitter_weighted_length(tweet)} chars):\n{tweet}\n"
-                f"Rewrite it to at most {char_budget} characters.",
+                user_content + f"\n\nPrevious draft:\n{tweet}\n\n{problem}",
             )
+            if retry:
+                tweet = retry
         if tweet and twitter_weighted_length(tweet) <= char_budget:
             return tweet
         print("WARNING: Claude draft over budget after retry; falling back to rule-based.", file=sys.stderr)

@@ -144,3 +144,16 @@ class TestClaudeRephrase:
         from bot.rephraser import rephrase_with_claude
         self._patch(monkeypatch, ["x" * 200])
         assert rephrase_with_claude("H", 100) is None
+
+    def test_retries_when_draft_just_copies_headline(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        calls = self._patch(monkeypatch, ["Storm floods Port Alder, leaving 4 dead.", "Four people died as a storm flooded Port Alder."])
+        out = rephrase_with_claude("Storm floods Port Alder, leaving 4 dead", 200)
+        assert out == "Four people died as a storm flooded Port Alder."
+        assert len(calls) == 2
+        assert "almost identical" in calls[1]["messages"][0]["content"]
+
+    def test_keeps_copy_if_retry_unavailable_but_valid(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        self._patch(monkeypatch, ["Storm floods Port Alder, leaving 4 dead."])
+        assert rephrase_with_claude("Storm floods Port Alder, leaving 4 dead", 200) is not None
