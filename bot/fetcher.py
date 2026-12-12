@@ -8,6 +8,7 @@ the exact DST transition dates are handled automatically.
 
 from __future__ import annotations
 
+import random
 import re
 import time
 from datetime import datetime, timezone
@@ -33,13 +34,41 @@ from .models import Article
 UTC = timezone.utc
 
 
+FEED_FETCH_ATTEMPTS = 4
+FEED_BACKOFF_BASE_SECONDS = 4.0   # 4s, 8s, 16s (+ jitter) between attempts
+FEED_RETRY_AFTER_CAP_SECONDS = 30.0
+FEED_PACING_SECONDS = 1.5         # polite gap between feeds; Google rate-limits runner IPs
+_RETRYABLE_STATUS = {429, 500, 502, 503, 504}
+
+
+def _backoff_seconds(attempt: int, retry_after: str | None) -> float:
+    delay = FEED_BACKOFF_BASE_SECONDS * (2 ** attempt)
+    if retry_after and retry_after.isdigit():
+        delay = max(delay, float(retry_after))
+    return min(delay, FEED_RETRY_AFTER_CAP_SECONDS) + random.uniform(0, 1.5)
+
+
 def fetch_raw_feed(url: str) -> feedparser.FeedParserDict:
-    """Download and parse a single RSS feed. Raises RuntimeError on failure."""
-    try:
-        resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
-        resp.raise_for_status()
-    except requests.RequestException as exc:
-        raise RuntimeError(f"Failed to fetch RSS feed from {url}: {exc}") from exc
+    """Download and parse a single RSS feed, retrying 429/5xx and network
+    errors with exponential backoff. Raises RuntimeError when all attempts fail."""
+    last_exc: Exception | None = None
+    for attempt in range(FEED_FETCH_ATTEMPTS):
+        retry_after = None
+        try:
+            resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT)
+            if resp.status_code in _RETRYABLE_STATUS:
+                retry_after = resp.headers.get("Retry-After")
+            resp.raise_for_status()
+            break
+        except requests.RequestException as exc:
+            last_exc = exc
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            retryable = status is None or status in _RETRYABLE_STATUS
+            if not retryable or attempt == FEED_FETCH_ATTEMPTS - 1:
+                raise RuntimeError(f"Failed to fetch RSS feed from {url}: {exc}") from exc
+            time.sleep(_backoff_seconds(attempt, retry_after))
+    else:  # pragma: no cover - loop always breaks or raises
+        raise RuntimeError(f"Failed to fetch RSS feed from {url}: {last_exc}")
 
     parsed = feedparser.parse(resp.content)
 
@@ -55,7 +84,9 @@ def fetch_all_feeds(feeds: dict[str, str] = FEEDS) -> dict[str, feedparser.FeedP
     Returns a dict mapping feed name to parsed feed. If all feeds fail, raises RuntimeError.
     """
     results = {}
-    for feed_name, feed_url in feeds.items():
+    for i, (feed_name, feed_url) in enumerate(feeds.items()):
+        if i:
+            time.sleep(FEED_PACING_SECONDS)
         try:
             results[feed_name] = fetch_raw_feed(feed_url)
             log.info("Fetched %s feed (%d entries)", feed_name, len(results[feed_name].entries))

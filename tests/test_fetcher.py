@@ -123,3 +123,45 @@ class TestMergeAndDedup:
         )
         result = merge_and_dedup_articles({"WORLD": [article1, article2]})
         assert len(result) == 2
+
+
+class TestFeedRetry:
+    def _resp(self, status, body=b"<rss><channel></channel></rss>"):
+        from unittest.mock import MagicMock
+        import requests
+        r = MagicMock()
+        r.status_code = status
+        r.headers = {}
+        r.content = body
+        if status >= 400:
+            r.raise_for_status.side_effect = requests.HTTPError(f"{status}", response=r)
+        return r
+
+    def test_retries_503_then_succeeds(self, monkeypatch):
+        from unittest.mock import patch
+        from bot import fetcher
+        monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
+        ok = self._resp(200, b"<?xml version='1.0'?><rss version='2.0'><channel><item><title>A - B</title></item></channel></rss>")
+        with patch("bot.fetcher.requests.get", side_effect=[self._resp(503), self._resp(429), ok]) as g:
+            parsed = fetcher.fetch_raw_feed("https://x")
+        assert g.call_count == 3 and len(parsed.entries) == 1
+
+    def test_gives_up_after_max_attempts(self, monkeypatch):
+        import pytest
+        from unittest.mock import patch
+        from bot import fetcher
+        monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
+        with patch("bot.fetcher.requests.get", side_effect=lambda *a, **k: self._resp(503)) as g:
+            with pytest.raises(RuntimeError):
+                fetcher.fetch_raw_feed("https://x")
+        assert g.call_count == fetcher.FEED_FETCH_ATTEMPTS
+
+    def test_does_not_retry_404(self, monkeypatch):
+        import pytest
+        from unittest.mock import patch
+        from bot import fetcher
+        monkeypatch.setattr(fetcher.time, "sleep", lambda s: None)
+        with patch("bot.fetcher.requests.get", return_value=self._resp(404)) as g:
+            with pytest.raises(RuntimeError):
+                fetcher.fetch_raw_feed("https://x")
+        assert g.call_count == 1

@@ -105,3 +105,35 @@ class TestCollect:
         from bot.pipeline import collect_cycle
         with patch("bot.pipeline.fetcher.fetch_all_feeds", side_effect=RuntimeError("x")):
             collect_cycle()  # no client argument, must not raise
+
+
+class TestSnapshotFallback:
+    ROWS = [{"feed": "WORLD", "title": "Big quake hits coast", "source": "BBC",
+             "link": "https://e/1", "published_utc": "2026-12-12T22:00:00+00:00"}]
+
+    def test_post_cycle_ranks_snapshot_when_all_feeds_fail(self):
+        from bot import pipeline
+        from bot.models import RankedStory
+        story = RankedStory(title="Big quake hits coast", source="BBC", link="https://e/1",
+                            published_paris="2026-12-12T23:00:00+01:00", cluster_size=1,
+                            cluster_headlines=[{"title": "Big quake hits coast", "source": "BBC"}])
+        with patch("bot.pipeline.fetcher.fetch_all_feeds", side_effect=RuntimeError("503")), \
+             patch("bot.pipeline.store.load_latest_snapshot", return_value=self.ROWS), \
+             patch("bot.pipeline.ranker.rank_articles", return_value=[story]) as rank:
+            out = pipeline._fetch_and_rank(datetime.now(timezone.utc), snapshot_fallback=True)
+        assert out == [story]
+        assert rank.call_args[0][0][0]["title"] == "Big quake hits coast"
+        assert rank.call_args[0][0][0]["published_paris"].endswith("+01:00")
+
+    def test_collect_does_not_use_fallback(self):
+        from bot import pipeline
+        with patch("bot.pipeline.fetcher.fetch_all_feeds", side_effect=RuntimeError("503")), \
+             patch("bot.pipeline.store.load_latest_snapshot", return_value=self.ROWS) as load:
+            assert pipeline._fetch_and_rank(datetime.now(timezone.utc)) is None
+        load.assert_not_called()
+
+    def test_no_snapshot_means_skip(self):
+        from bot import pipeline
+        with patch("bot.pipeline.fetcher.fetch_all_feeds", side_effect=RuntimeError("503")), \
+             patch("bot.pipeline.store.load_latest_snapshot", return_value=None):
+            assert pipeline._fetch_and_rank(datetime.now(timezone.utc), snapshot_fallback=True) is None

@@ -126,3 +126,31 @@ def save_snapshot(articles: list[dict]) -> None:
             )
     except Exception as exc:  # noqa: BLE001
         log.warning("Supabase snapshot failed (%s); continuing.", exc)
+
+
+def load_latest_snapshot(max_age_hours: float = 6.0) -> Optional[list[dict]]:
+    """Articles from the most recent snapshot no older than `max_age_hours`.
+
+    Used as a fallback when Google News is unreachable, so a post cycle can
+    still rank (ages come from each article's own publish time, so freshness
+    rules stay honest). Returns None if the DB is off, empty or stale.
+    """
+    if not enabled():
+        return None
+    try:
+        with _conn() as conn, conn.cursor() as cur:
+            cur.execute(
+                "select feed, title, source, link, published_utc from article_snapshots "
+                "where collected_at = (select max(collected_at) from article_snapshots) "
+                "and collected_at > now() - make_interval(secs => %s) "
+                "order by feed_position",
+                (max_age_hours * 3600,),
+            )
+            rows = cur.fetchall()
+        return [
+            {"feed": f, "title": t, "source": s, "link": l, "published_utc": p}
+            for f, t, s, l, p in rows
+        ] or None
+    except Exception as exc:  # noqa: BLE001
+        log.warning("Supabase snapshot load failed (%s).", exc)
+        return None

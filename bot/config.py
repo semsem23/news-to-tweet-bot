@@ -60,6 +60,10 @@ FEEDS = {
 }
 
 REQUEST_TIMEOUT = 15  # seconds
+
+# If every feed fails during a post cycle, rank the last Supabase snapshot as long
+# as it is no older than this (ages still come from each article's publish time).
+SNAPSHOT_FALLBACK_MAX_AGE_HOURS = 6.0
 USER_AGENT = "Mozilla/5.0 (compatible; NewsToTweetBot/1.0; +https://github.com/)"
 
 
