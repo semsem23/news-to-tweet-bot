@@ -171,6 +171,9 @@ How to write it:
 are ideal when context exists; one sentence otherwise.
 - Do NOT copy the headline verbatim or just add a period. Change the sentence structure and \
 word choice while keeping every fact exactly.
+- Write as a direct news statement. NEVER mention "the headline", "this report", "this article" or
+"other outlets". If the headline bundles extra items ("... and more Mideast news", "... and other
+stories"), report only the main fact and ignore the roundup tail.
 - Neutral, precise tone. No clickbait, no sensational adjectives, no rhetorical questions.
 - Never invent details, numbers, names, causes or quotes that are not in the headlines provided.
 - Use numerals as given. Keep names spelled exactly as in the source.
@@ -184,6 +187,17 @@ Example (invented, for style only; never reuse its facts)
 Headline: Storm floods Port Alder, leaving 4 dead and thousands without power
 Other outlets: Port Alder declares emergency as river bursts banks; Rescuers search flooded streets in Port Alder
 Tweet: Four people have died after a storm flooded Port Alder, cutting power to thousands of homes. The city has declared an emergency as rescuers search the submerged streets."""
+
+
+_META_PATTERN = re.compile(
+    r"\bheadlines?\b|\bthis (report|article|story|piece)\b|\bother outlets\b|\bmore (mideast|world|news)\b",
+    re.IGNORECASE,
+)
+
+
+def _has_meta(draft: str) -> bool:
+    """True when the draft talks about the source text instead of the news."""
+    return bool(_META_PATTERN.search(draft))
 
 
 def _too_similar(draft: str, title: str) -> bool:
@@ -258,6 +272,11 @@ def rephrase_with_claude(
             problem = (
                 f"Your draft was too long ({twitter_weighted_length(tweet)} chars). "
                 f"Rewrite it to at most {char_budget} characters."
+            )
+        elif tweet and _has_meta(tweet):
+            problem = (
+                "Your draft talks about the headline/report itself. Rewrite it as a direct "
+                "news statement of the main fact only; ignore any 'and more news' roundup tail."
             )
         elif tweet and _too_similar(tweet, title):
             problem = (

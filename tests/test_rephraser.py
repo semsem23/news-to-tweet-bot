@@ -182,3 +182,13 @@ class TestClaudeRephrase:
         rephrase_with_claude("Some other headline", 200)
         assert calls[0]["thinking"] == {"type": "disabled"}
         assert calls[0]["max_tokens"] >= 400
+
+    def test_retries_when_draft_talks_about_the_headline(self, monkeypatch):
+        from bot.rephraser import rephrase_with_claude
+        calls = self._patch(monkeypatch, [
+            "The death toll has risen to 57. The headline also points to other developments.",
+            "The death toll from a strike on a Houthi-run prison has risen to 57.",
+        ])
+        out = rephrase_with_claude("Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news", 288)
+        assert out == "The death toll from a strike on a Houthi-run prison has risen to 57."
+        assert "talks about the headline" in calls[1]["messages"][0]["content"]
