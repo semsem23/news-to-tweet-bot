@@ -11,8 +11,10 @@ from .config import (
     DEDUP_LOOKBACK_HOURS,
     ENABLE_TREND_SCORING,
     INCLUDE_LINK,
+    PARIS_TZ,
     POST_MIN_INTERVAL_MINUTES,
     RESOLVE_REAL_ARTICLE_URL,
+    SNAPSHOT_FALLBACK_MAX_AGE_HOURS,
     TOP_N,
     TWEET_MAX_CHARS,
     log,
@@ -21,37 +23,17 @@ from .models import PostedEntry
 from datetime import timedelta
 
 
-def _fetch_and_rank(now: datetime) -> list | None:
-    """Fetch every feed, filter, cluster and rank.
-
-    Ranking also records this cycle's momentum buckets (bot/momentum.py ->
-    data/trend_history.json), which is what makes hourly collection useful:
-    the 3-hourly post cycle ranks against a time series, not one snapshot.
-    Returns None when there is nothing to rank.
-    """
-    # Fetch all feeds
-    try:
-        feeds_dict = fetcher.fetch_all_feeds()
-    except RuntimeError as exc:
-        log.error("All feeds failed to fetch: %s. Skipping this cycle.", exc)
-        return None
-
-    # Parse entries from each feed, tagged with feed name
+def _articles_from_feeds(feeds_dict: dict) -> list[dict] | None:
+    """Parse, merge, dedup and headline-filter fetched feeds into ranker input."""
     articles_by_feed: dict[str, list] = {}
     for feed_name, parsed_feed in feeds_dict.items():
-        articles = fetcher.parse_entries(parsed_feed, feed_name=feed_name)
-        articles_by_feed[feed_name] = articles
+        articles_by_feed[feed_name] = fetcher.parse_entries(parsed_feed, feed_name=feed_name)
 
-    # Merge and deduplicate by link
-    all_articles = fetcher.merge_and_dedup_articles({
-        feed_name: articles for feed_name, articles in articles_by_feed.items()
-    })
-
+    all_articles = fetcher.merge_and_dedup_articles(articles_by_feed)
     if not all_articles:
         log.warning("No articles returned from feeds this cycle; skipping.")
         return None
 
-    # Apply headline filters
     filtered_articles = []
     filtered_count = 0
     for article in all_articles:
@@ -66,13 +48,65 @@ def _fetch_and_rank(now: datetime) -> list | None:
         "Filtered %d articles (disqualified). %d articles remain for ranking.",
         filtered_count, len(filtered_articles),
     )
-
     if not filtered_articles:
         log.warning("All articles were filtered out; nothing to rank.")
         return None
 
-    articles = [a.to_dict() for a in filtered_articles]
-    store.save_snapshot(articles)
+    return [a.to_dict() for a in filtered_articles]
+
+
+def _articles_from_snapshot(rows: list[dict]) -> list[dict]:
+    """Rebuild ranker input from stored snapshot rows (already filtered)."""
+    out = []
+    for row in rows:
+        try:
+            published_paris = (
+                datetime.fromisoformat(row["published_utc"]).astimezone(PARIS_TZ).isoformat()
+            )
+        except (TypeError, ValueError, KeyError):
+            continue  # undated rows can't be aged; skip rather than guess
+        out.append({
+            "title": row["title"],
+            "raw_title": row["title"],
+            "source": row.get("source") or "Unknown",
+            "link": row["link"],
+            "published_utc": row["published_utc"],
+            "published_paris": published_paris,
+            "feed": row.get("feed") or "",
+            "feeds": [row.get("feed") or ""],
+        })
+    return out
+
+
+def _fetch_and_rank(now: datetime, snapshot_fallback: bool = False) -> list | None:
+    """Fetch every feed, filter, cluster and rank.
+
+    Ranking also records this cycle's momentum buckets (bot/momentum.py),
+    which is what makes hourly collection useful: the 3-hourly post cycle
+    ranks against a time series, not one snapshot.
+
+    With snapshot_fallback (post cycles only), if Google News is unreachable
+    the last Supabase snapshot (<= SNAPSHOT_FALLBACK_MAX_AGE_HOURS old) is
+    ranked instead of skipping the cycle. Returns None when there is nothing
+    to rank.
+    """
+    try:
+        feeds_dict = fetcher.fetch_all_feeds()
+    except RuntimeError as exc:
+        rows = store.load_latest_snapshot(SNAPSHOT_FALLBACK_MAX_AGE_HOURS) if snapshot_fallback else None
+        articles = _articles_from_snapshot(rows) if rows else []
+        if not articles:
+            log.error("All feeds failed to fetch: %s. Skipping this cycle.", exc)
+            return None
+        log.warning(
+            "All feeds failed (%s). Ranking %d articles from the last stored snapshot instead.",
+            exc, len(articles),
+        )
+    else:
+        articles = _articles_from_feeds(feeds_dict)
+        if articles is None:
+            return None
+        store.save_snapshot(articles)
 
     ranked = ranker.rank_articles(articles, top_n=TOP_N)
     if not ranked:
@@ -137,7 +171,7 @@ def run_cycle(client: tweepy.Client, dry_run: bool = False) -> None:
                 )
                 return
 
-    ranked = _fetch_and_rank(now)
+    ranked = _fetch_and_rank(now, snapshot_fallback=True)
     if ranked is None:
         return
 
