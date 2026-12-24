@@ -22,30 +22,6 @@
   },
   {
     "signature": [
-      "ameri",
-      "chang",
-      "gover",
-      "lake",
-      "local",
-      "name",
-      "ontar",
-      "renam",
-      "sue",
-      "trump",
-      "upsta",
-      "york"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "MS NOW"
-      ],
-      "2026-12-22T17:00": [
-        "MS NOW"
-      ]
-    }
-  },
-  {
-    "signature": [
       "chip",
       "contr",
       "expor",
@@ -62,12 +38,6 @@
       "vote"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Finance"
-      ],
       "2026-12-22T22:00": [
         "Yahoo Finance"
       ],
@@ -119,49 +89,6 @@
   },
   {
     "signature": [
-      "all",
-      "aveng",
-      "box",
-      "broke",
-      "dooms",
-      "dune",
-      "miles",
-      "offic",
-      "recor",
-      "share"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Gizmodo"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "chill",
-      "drops",
-      "fleet",
-      "hormu",
-      "iran",
-      "layin",
-      "mine",
-      "navy",
-      "notic",
-      "puts",
-      "strai",
-      "video"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Fox News"
-      ],
-      "2026-12-22T17:00": [
-        "Fox News"
-      ]
-    }
-  },
-  {
-    "signature": [
       "conse",
       "docto",
       "dozen",
@@ -202,62 +129,6 @@
     "buckets": {
       "2026-12-22T22:00": [
         "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "anxie",
-      "conta",
-      "heart",
-      "insec",
-      "olivi",
-      "rodri",
-      "songw",
-      "takea"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "cente",
-      "compa",
-      "launc",
-      "megas",
-      "nvidi",
-      "probe",
-      "scand",
-      "singa"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News"
-      ],
-      "2026-12-22T17:00": [
-        "NBC News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "block",
-      "calls",
-      "enter",
-      "frenc",
-      "gaza",
-      "israe",
-      "lift"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Al Jazeera"
-      ],
-      "2026-12-22T17:00": [
-        "Al Jazeera"
       ]
     }
   },
@@ -317,12 +188,6 @@
       "trump"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ],
@@ -334,146 +199,6 @@
       ],
       "2026-12-23T07:00": [
         "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "100",
-      "anoth",
-      "comma",
-      "east",
-      "front",
-      "regai",
-      "senio",
-      "ukrai"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bodyg",
-      "burne",
-      "defen",
-      "europ",
-      "firms",
-      "phone",
-      "russi",
-      "secur",
-      "step",
-      "threa"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "alleg",
-      "cambr",
-      "chanc",
-      "condu",
-      "fresh",
-      "spurs",
-      "unive"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Bloomberg.com"
-      ],
-      "2026-12-22T17:00": [
-        "Bloomberg.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "anthr",
-      "deals",
-      "dolla",
-      "float",
-      "front",
-      "milli",
-      "multi",
-      "opena",
-      "scoop",
-      "unrel"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "'the",
-      "age'",
-      "endin",
-      "expla",
-      "final",
-      "gilde",
-      "hints",
-      "seaso"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Deadline"
-      ],
-      "2026-12-22T17:00": [
-        "Deadline"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "2026",
-      "balti",
-      "decem",
-      "gamet",
-      "live",
-      "pitts",
-      "raven",
-      "score",
-      "stats",
-      "steel"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "civil",
-      "defen",
-      "gaza",
-      "hit",
-      "israe",
-      "killi",
-      "shell",
-      "three",
-      "wareh"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
       ]
     }
   },
@@ -499,67 +224,6 @@
       ],
       "2026-12-23T07:00": [
         "The Jerusalem Post"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "abuse",
-      "addre",
-      "call",
-      "leade",
-      "leo",
-      "makes",
-      "pope",
-      "trans",
-      "vatic"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CNN"
-      ],
-      "2026-12-22T17:00": [
-        "CNN"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "explo",
-      "linki",
-      "pertu",
-      "repor",
-      "russi",
-      "serbi"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "POLITICO.eu"
-      ],
-      "2026-12-22T17:00": [
-        "POLITICO.eu"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "'plag",
-      "chief",
-      "deadl",
-      "deman",
-      "envoy",
-      "erupt",
-      "expel",
-      "gunfi",
-      "hezbo",
-      "leban"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Fox News"
-      ],
-      "2026-12-22T17:00": [
-        "Fox News"
       ]
     }
   },
@@ -624,9 +288,6 @@
       "trump"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "CNN"
-      ],
       "2026-12-22T22:00": [
         "CNN"
       ],
@@ -643,30 +304,6 @@
   },
   {
     "signature": [
-      "abusi",
-      "camer",
-      "delet",
-      "expos",
-      "flock",
-      "helpe",
-      "licen",
-      "logs",
-      "offic",
-      "plate",
-      "polic",
-      "searc"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "TechSpot"
-      ],
-      "2026-12-22T17:00": [
-        "TechSpot"
-      ]
-    }
-  },
-  {
-    "signature": [
       "2026",
       "clima",
       "might",
@@ -677,9 +314,6 @@
       "you"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "BBC"
-      ],
       "2026-12-23T05:00": [
         "BBC"
       ],
@@ -700,62 +334,11 @@
       "ukrai"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "WSJ"
-      ],
-      "2026-12-22T17:00": [
-        "WSJ"
-      ],
       "2026-12-22T22:00": [
         "WSJ"
       ],
       "2026-12-22T23:00": [
         "WSJ"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "amy",
-      "democ",
-      "elect",
-      "gov",
-      "kelly",
-      "klobu",
-      "minne",
-      "morri",
-      "names",
-      "picks",
-      "rep",
-      "repla",
-      "seat",
-      "senat",
-      "succe"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "FOX 9 Minneapolis-St. Paul"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "acros",
-      "area",
-      "knock",
-      "orego",
-      "portl",
-      "pound",
-      "power",
-      "state",
-      "storm"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "OregonLive.com"
       ]
     }
   },
@@ -774,12 +357,6 @@
       "yards"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ]
@@ -801,12 +378,6 @@
       "worre"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "WESH"
-      ],
-      "2026-12-22T17:00": [
-        "WESH"
-      ],
       "2026-12-22T22:00": [
         "FOX 35 Orlando"
       ]
@@ -848,12 +419,6 @@
       "year"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "AP News"
       ],
@@ -880,12 +445,6 @@
       "unive"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News"
-      ],
-      "2026-12-22T17:00": [
-        "NBC News"
-      ],
       "2026-12-22T22:00": [
         "NBC News"
       ],
@@ -939,12 +498,6 @@
       "unit"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "MPR News"
-      ],
-      "2026-12-22T17:00": [
-        "MPR News"
-      ],
       "2026-12-22T22:00": [
         "MPR News"
       ],
@@ -969,37 +522,10 @@
       "souff"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Fierce Biotech"
-      ],
-      "2026-12-22T17:00": [
-        "Fierce Biotech"
-      ],
       "2026-12-22T22:00": [
         "Fierce Biotech"
       ],
       "2026-12-22T23:00": [
-        "Fierce Biotech"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "adc",
-      "all",
-      "cases",
-      "enrol",
-      "fatal",
-      "gsk",
-      "hyped",
-      "inves",
-      "much",
-      "pause",
-      "sepsi",
-      "trial"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
         "Fierce Biotech"
       ]
     }
@@ -1015,12 +541,6 @@
       "revie"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Roger Ebert"
-      ],
-      "2026-12-22T17:00": [
-        "Roger Ebert"
-      ],
       "2026-12-22T22:00": [
         "Roger Ebert"
       ],
@@ -1049,53 +569,6 @@
   },
   {
     "signature": [
-      "battl",
-      "bolto",
-      "brain",
-      "cance",
-      "caree",
-      "life",
-      "micha",
-      "revis"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "USA Today"
-      ],
-      "2026-12-22T17:00": [
-        "USA Today"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "2042",
-      "admit",
-      "boss",
-      "curse",
-      "feige",
-      "film",
-      "gift",
-      "ideas",
-      "inter",
-      "kevin",
-      "mappe",
-      "marve",
-      "movie",
-      "our",
-      "throu"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Variety"
-      ],
-      "2026-12-22T17:00": [
-        "Variety"
-      ]
-    }
-  },
-  {
-    "signature": [
       "begin",
       "brown",
       "growt",
@@ -1106,12 +579,6 @@
       "shede"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Andscape"
-      ],
-      "2026-12-22T17:00": [
-        "Andscape"
-      ],
       "2026-12-22T22:00": [
         "Andscape"
       ],
@@ -1123,85 +590,6 @@
       ],
       "2026-12-23T07:00": [
         "Andscape"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "athle",
-      "conte",
-      "could",
-      "cousi",
-      "every",
-      "fatal",
-      "flaws",
-      "inclu",
-      "kirk",
-      "nfl",
-      "pick",
-      "sink",
-      "six",
-      "vikin"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "baske",
-      "break",
-      "down",
-      "follo",
-      "poll",
-      "top",
-      "week",
-      "women"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ],
-      "2026-12-22T17:00": [
-        "ESPN"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bachm",
-      "bear",
-      "cfp",
-      "india",
-      "naysa",
-      "silen",
-      "win"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Deseret News"
-      ],
-      "2026-12-22T17:00": [
-        "Deseret News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bijan",
-      "knee",
-      "preca",
-      "robin",
-      "tests"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
       ]
     }
   },
@@ -1220,12 +608,6 @@
       "sea"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
-      ],
       "2026-12-22T23:00": [
         "Reuters"
       ]
@@ -1296,37 +678,11 @@
       "react"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Guardian"
-      ],
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ],
       "2026-12-22T22:00": [
         "The Guardian"
       ],
       "2026-12-22T23:00": [
         "The Guardian"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ally",
-      "names",
-      "ouste",
-      "phili",
-      "presi",
-      "repla",
-      "senat",
-      "vice"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
       ]
     }
   },
@@ -1350,36 +706,11 @@
       "super"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "PBS"
-      ],
-      "2026-12-22T17:00": [
-        "PBS"
-      ],
       "2026-12-22T22:00": [
         "PBS"
       ],
       "2026-12-22T23:00": [
         "PBS"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ascen",
-      "black",
-      "congr",
-      "histo",
-      "leade",
-      "momen",
-      "power",
-      "ranks",
-      "very",
-      "women"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Politico"
       ]
     }
   },
@@ -1403,42 +734,11 @@
       "wrong"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ABC7 Los Angeles"
-      ],
-      "2026-12-22T17:00": [
-        "ABC7 Los Angeles"
-      ],
       "2026-12-22T22:00": [
         "ABC7 Los Angeles"
       ],
       "2026-12-22T23:00": [
         "ABC7 Los Angeles"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "acros",
-      "commu",
-      "crash",
-      "durin",
-      "falls",
-      "light",
-      "maine",
-      "morni",
-      "numer",
-      "offs",
-      "repor",
-      "slide",
-      "snow"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WMTW"
-      ],
-      "2026-12-22T17:00": [
-        "WMTW"
       ]
     }
   },
@@ -1456,12 +756,6 @@
       "week"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Weather Channel"
-      ],
-      "2026-12-22T17:00": [
-        "The Weather Channel"
-      ],
       "2026-12-22T22:00": [
         "The Weather Channel"
       ],
@@ -1481,99 +775,11 @@
       "shows"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Slate"
-      ],
-      "2026-12-22T17:00": [
-        "Slate"
-      ],
       "2026-12-22T22:00": [
         "Slate"
       ],
       "2026-12-22T23:00": [
         "Slate"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "away",
-      "burgl",
-      "calls",
-      "camer",
-      "got",
-      "home",
-      "polic",
-      "resid",
-      "seein",
-      "they"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "KTLA"
-      ],
-      "2026-12-22T17:00": [
-        "KTLA"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "michi",
-      "mph",
-      "part",
-      "possi",
-      "sever",
-      "thund",
-      "weath",
-      "wedne",
-      "winds"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "MLive.com"
-      ],
-      "2026-12-22T17:00": [
-        "MLive.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "deal",
-      "europ",
-      "make",
-      "prote",
-      "putin",
-      "secur",
-      "tells",
-      "ukrai",
-      "won"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Politico"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "cheap",
-      "cyber",
-      "defen",
-      "easie",
-      "makin",
-      "micro",
-      "nadel",
-      "urges",
-      "warns"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
       ]
     }
   },
@@ -1591,12 +797,6 @@
       "warre"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hill"
-      ],
-      "2026-12-22T17:00": [
-        "The Hill"
-      ],
       "2026-12-22T22:00": [
         "The Hill"
       ],
@@ -1608,28 +808,6 @@
       ],
       "2026-12-23T07:00": [
         "The Hill"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "acces",
-      "chine",
-      "chip",
-      "chips",
-      "firms",
-      "focus",
-      "lawma",
-      "lets",
-      "looph",
-      "nvidi",
-      "smugg",
-      "soil",
-      "while"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
       ]
     }
   },
@@ -1647,12 +825,6 @@
       "year"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "2026-12-22T17:00": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
       "2026-12-22T22:00": [
         "ABC News - Breaking News, Latest News and Videos"
       ],
@@ -1701,12 +873,6 @@
       "won"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hollywood Reporter"
-      ],
-      "2026-12-22T17:00": [
-        "The Hollywood Reporter"
-      ],
       "2026-12-22T22:00": [
         "Entertainment Weekly"
       ],
@@ -1724,35 +890,6 @@
       ],
       "2026-12-23T14:00": [
         "Variety"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "2027",
-      "ameri",
-      "bob",
-      "burge",
-      "dad",
-      "dates",
-      "fall",
-      "famil",
-      "fox",
-      "guy",
-      "premi",
-      "relea",
-      "seaso",
-      "set",
-      "sets",
-      "skipp",
-      "winte"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Variety"
-      ],
-      "2026-12-22T17:00": [
-        "Deadline"
       ]
     }
   },
@@ -1782,30 +919,6 @@
   },
   {
     "signature": [
-      "benga",
-      "best",
-      "dolph",
-      "grade",
-      "packe",
-      "panth",
-      "pff",
-      "playe",
-      "week",
-      "win",
-      "worst"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Panthers Wire"
-      ],
-      "2026-12-22T17:00": [
-        "Packers Wire",
-        "Panthers Wire"
-      ]
-    }
-  },
-  {
-    "signature": [
       "bosto",
       "colle",
       "follo",
@@ -1821,9 +934,6 @@
       "until"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "WCVB"
-      ],
       "2026-12-22T22:00": [
         "ABC News - Breaking News, Latest News and Videos"
       ]
@@ -1843,9 +953,6 @@
       "ranki"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "CBS Sports"
-      ],
       "2026-12-22T22:00": [
         "CBS Sports"
       ],
@@ -1857,41 +964,6 @@
       ],
       "2026-12-23T07:00": [
         "CBS Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bucks",
-      "carry",
-      "caugh",
-      "chara",
-      "gary",
-      "got",
-      "scand",
-      "shams",
-      "trent",
-      "water"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "SB Nation"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "detro",
-      "grade",
-      "lions",
-      "meet",
-      "quart",
-      "vikin",
-      "you"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "MLive.com"
       ]
     }
   },
@@ -1909,36 +981,11 @@
       "wife"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News"
-      ],
-      "2026-12-22T17:00": [
-        "NBC News"
-      ],
       "2026-12-22T22:00": [
         "NBC News"
       ],
       "2026-12-22T23:00": [
         "NBC News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "intif",
-      "israe",
-      "minis",
-      "netan",
-      "prote",
-      "tight",
-      "warns"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Guardian"
-      ],
-      "2026-12-22T17:00": [
-        "The Guardian"
       ]
     }
   },
@@ -1958,12 +1005,6 @@
       "viole"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "PBS"
-      ],
-      "2026-12-22T17:00": [
-        "PBS"
-      ],
       "2026-12-22T22:00": [
         "PBS"
       ],
@@ -2003,12 +1044,6 @@
       "staye"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NPR"
-      ],
-      "2026-12-22T17:00": [
-        "NPR"
-      ],
       "2026-12-22T22:00": [
         "NPR"
       ],
@@ -2020,28 +1055,6 @@
       ],
       "2026-12-23T07:00": [
         "NPR"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "backe",
-      "city",
-      "congo",
-      "easte",
-      "push",
-      "rebel",
-      "renew",
-      "rwand",
-      "strat",
-      "towar"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
       ]
     }
   },
@@ -2064,9 +1077,6 @@
       "youtu"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "AP News"
       ],
@@ -2090,28 +1100,6 @@
       ],
       "2026-12-23T21:00": [
         "The Washington Post"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ahead",
-      "chris",
-      "impac",
-      "minne",
-      "snow",
-      "storm",
-      "timin",
-      "total",
-      "trave",
-      "winte"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ],
-      "2026-12-22T17:00": [
-        "CBS News"
       ]
     }
   },
@@ -2149,12 +1137,6 @@
       "year"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ],
@@ -2176,9 +1158,6 @@
       "sues"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Los Angeles Times"
-      ],
       "2026-12-22T22:00": [
         "Los Angeles Times"
       ],
@@ -2204,12 +1183,6 @@
       "windo"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "SFGATE"
-      ],
-      "2026-12-22T17:00": [
-        "SFGATE"
-      ],
       "2026-12-22T22:00": [
         "SFGATE"
       ],
@@ -2247,12 +1220,6 @@
       "war"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "CNBC"
-      ],
-      "2026-12-22T17:00": [
-        "CNBC"
-      ],
       "2026-12-22T22:00": [
         "CNBC"
       ]
@@ -2302,81 +1269,11 @@
       "trump"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "CBS News"
-      ],
       "2026-12-22T22:00": [
         "NBC News"
       ],
       "2026-12-22T23:00": [
         "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "allen",
-      "convi",
-      "famil",
-      "follo",
-      "germa",
-      "liber",
-      "murde",
-      "overt",
-      "relea",
-      "richa",
-      "state"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WNDU"
-      ],
-      "2026-12-22T17:00": [
-        "WNDU"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ambul",
-      "being",
-      "girl",
-      "jerse",
-      "kille",
-      "old",
-      "penns",
-      "scoot",
-      "struc",
-      "virtu",
-      "year"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "6abc Philadelphia"
-      ],
-      "2026-12-22T17:00": [
-        "6abc Philadelphia"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "energ",
-      "law",
-      "major",
-      "monum",
-      "permi",
-      "power",
-      "regul",
-      "sees",
-      "shift"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Politico"
-      ],
-      "2026-12-22T17:00": [
-        "Politico"
       ]
     }
   },
@@ -2394,12 +1291,6 @@
       "use"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Los Angeles Times"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "Los Angeles Times"
       ],
@@ -2420,41 +1311,6 @@
       ],
       "2026-12-23T21:00": [
         "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "2026",
-      "220",
-      "500",
-      "anthr",
-      "climb",
-      "day",
-      "dec",
-      "dow",
-      "ends",
-      "fourt",
-      "gains",
-      "index",
-      "joini",
-      "key",
-      "log",
-      "marke",
-      "megac",
-      "nasda",
-      "news",
-      "point",
-      "slide",
-      "stock",
-      "tech"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "MarketWatch"
-      ],
-      "2026-12-22T17:00": [
-        "MarketWatch"
       ]
     }
   },
@@ -2508,27 +1364,6 @@
   },
   {
     "signature": [
-      "blast",
-      "cashi",
-      "ceo",
-      "creat",
-      "crisi",
-      "cyber",
-      "labs",
-      "micro",
-      "then"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "TechCrunch"
-      ],
-      "2026-12-22T17:00": [
-        "TechCrunch"
-      ]
-    }
-  },
-  {
-    "signature": [
       "billi",
       "cente",
       "colla",
@@ -2539,12 +1374,6 @@
       "winds"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Futurism"
-      ],
-      "2026-12-22T17:00": [
-        "Futurism"
-      ],
       "2026-12-22T22:00": [
         "Futurism"
       ],
@@ -2577,12 +1406,6 @@
       "vehic"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "AP News"
       ],
@@ -2602,22 +1425,6 @@
   },
   {
     "signature": [
-      "hirin",
-      "slowi",
-      "worke",
-      "young"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
       "bing",
       "brows",
       "down",
@@ -2630,12 +1437,6 @@
       "strip"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Ars Technica"
-      ],
-      "2026-12-22T17:00": [
-        "Ars Technica"
-      ],
       "2026-12-22T22:00": [
         "Ars Technica"
       ],
@@ -2647,27 +1448,6 @@
       ],
       "2026-12-23T07:00": [
         "Ars Technica"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "abbvi",
-      "deal",
-      "dents",
-      "hopes",
-      "obesi",
-      "plung",
-      "takeo",
-      "thera",
-      "vikin"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo! Finance Canada"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo! Finance Canada"
       ]
     }
   },
@@ -2702,25 +1482,6 @@
   },
   {
     "signature": [
-      "anoth",
-      "conce",
-      "emplo",
-      "front",
-      "googl",
-      "leave",
-      "pacin"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "TechCrunch"
-      ],
-      "2026-12-22T17:00": [
-        "TechCrunch"
-      ]
-    }
-  },
-  {
-    "signature": [
       "cause",
       "death",
       "dies",
@@ -2734,54 +1495,11 @@
       "valli"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Independent"
-      ],
-      "2026-12-22T17:00": [
-        "USA Today"
-      ],
       "2026-12-22T23:00": [
         "Los Angeles Times"
       ],
       "2026-12-23T05:00": [
         "Los Angeles Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ball",
-      "bianc",
-      "censo",
-      "golf",
-      "renew",
-      "vows"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Cut"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "21st",
-      "alaba",
-      "barke",
-      "birth",
-      "daugh",
-      "dinne",
-      "heart",
-      "share",
-      "speec",
-      "travi"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "E! News"
-      ],
-      "2026-12-22T17:00": [
-        "E! News"
       ]
     }
   },
@@ -2795,12 +1513,6 @@
       "read"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Conversation"
-      ],
-      "2026-12-22T17:00": [
-        "The Conversation"
-      ],
       "2026-12-22T22:00": [
         "The Conversation"
       ],
@@ -2840,68 +1552,6 @@
   },
   {
     "signature": [
-      "chris",
-      "early",
-      "famil",
-      "haddi",
-      "rihan",
-      "stock",
-      "tiffa",
-      "treat",
-      "visit"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "SFGATE"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bosto",
-      "colle",
-      "entir",
-      "fall",
-      "follo",
-      "hazin",
-      "hocke",
-      "incid",
-      "levie",
-      "men",
-      "repor",
-      "suspe",
-      "team",
-      "two",
-      "week",
-      "weeks"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Boston Globe"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "capit",
-      "colla",
-      "comeb",
-      "featu",
-      "nfl",
-      "week",
-      "york"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News"
-      ],
-      "2026-12-22T17:00": [
-        "NBC News"
-      ]
-    }
-  },
-  {
-    "signature": [
       "circu",
       "cowbo",
       "netfl",
@@ -2914,12 +1564,6 @@
       "which"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Dallas News"
-      ],
-      "2026-12-22T17:00": [
-        "Dallas News"
-      ],
       "2026-12-23T05:00": [
         "Dallas News"
       ],
@@ -2948,33 +1592,8 @@
       "win"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "New York Post"
-      ],
-      "2026-12-22T17:00": [
-        "New York Post"
-      ],
       "2026-12-22T22:00": [
         "New York Post"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "batem",
-      "case",
-      "domes",
-      "georg",
-      "grand",
-      "indic",
-      "jury",
-      "rasho",
-      "raven",
-      "viole"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Baltimore Banner"
       ]
     }
   },
@@ -2992,12 +1611,6 @@
       "team"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NPR"
-      ],
-      "2026-12-22T17:00": [
-        "NPR"
-      ],
       "2026-12-22T23:00": [
         "NPR"
       ]
@@ -3017,40 +1630,11 @@
       "under"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "247Sports"
-      ],
       "2026-12-22T22:00": [
         "247Sports"
       ],
       "2026-12-23T07:00": [
         "247Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bowl",
-      "cfp",
-      "chart",
-      "cotto",
-      "dame",
-      "depth",
-      "footb",
-      "four",
-      "injur",
-      "iowa",
-      "notre",
-      "playe",
-      "repor",
-      "ruled"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "One Foot Down"
-      ],
-      "2026-12-22T17:00": [
-        "One Foot Down"
       ]
     }
   },
@@ -3066,51 +1650,8 @@
       "super"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "MLSsoccer.com"
-      ],
-      "2026-12-22T17:00": [
-        "MLSsoccer.com"
-      ],
       "2026-12-22T22:00": [
         "MLSsoccer.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "calli",
-      "chang",
-      "coach",
-      "comma",
-      "falco",
-      "fans",
-      "frust",
-      "left",
-      "loss",
-      "some"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WTOP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "coen",
-      "concu",
-      "lawre",
-      "proto",
-      "still",
-      "trevo"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
       ]
     }
   },
@@ -3125,12 +1666,6 @@
       "sessi"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "247Sports"
-      ],
-      "2026-12-22T17:00": [
-        "247Sports"
-      ],
       "2026-12-22T22:00": [
         "247Sports"
       ],
@@ -3147,25 +1682,6 @@
   },
   {
     "signature": [
-      "all",
-      "break",
-      "down",
-      "nfc's",
-      "playo",
-      "scena",
-      "seed"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "SFGATE"
-      ],
-      "2026-12-22T17:00": [
-        "SFGATE"
-      ]
-    }
-  },
-  {
-    "signature": [
       "bucks",
       "game",
       "holdi",
@@ -3176,12 +1692,6 @@
       "wemba"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ],
-      "2026-12-22T17:00": [
-        "ESPN"
-      ],
       "2026-12-22T22:00": [
         "ESPN"
       ]
@@ -3268,12 +1778,6 @@
       "weapo"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Axios"
-      ],
-      "2026-12-22T17:00": [
-        "Axios"
-      ],
       "2026-12-22T22:00": [
         "Axios"
       ],
@@ -3312,12 +1816,6 @@
       "suspe"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Al Jazeera"
-      ],
-      "2026-12-22T17:00": [
-        "Al Jazeera"
-      ],
       "2026-12-22T23:00": [
         "Al Jazeera"
       ],
@@ -3346,12 +1844,6 @@
       "wraps"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "USNI News"
-      ],
-      "2026-12-22T17:00": [
-        "USNI News"
-      ],
       "2026-12-22T22:00": [
         "USNI News"
       ],
@@ -3363,46 +1855,6 @@
       ],
       "2026-12-23T13:00": [
         "USNI News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "drain",
-      "econo",
-      "intel",
-      "losse",
-      "recor",
-      "russi",
-      "ukrai",
-      "war",
-      "worke"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "UNITED24 Media"
-      ],
-      "2026-12-22T17:00": [
-        "UNITED24 Media"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "borde",
-      "excla",
-      "nato'",
-      "polan",
-      "russi",
-      "secur",
-      "works"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
       ]
     }
   },
@@ -3422,12 +1874,6 @@
       "resig"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ],
       "2026-12-22T23:00": [
         "The Guardian"
       ],
@@ -3436,31 +1882,6 @@
       ],
       "2026-12-23T07:00": [
         "The Guardian"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ameri",
-      "block",
-      "cross",
-      "democ",
-      "found",
-      "histo",
-      "libra",
-      "plans",
-      "red",
-      "repor",
-      "sale",
-      "sell",
-      "stop",
-      "top",
-      "trump",
-      "vow"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "BBC"
       ]
     }
   },
@@ -3501,12 +1922,6 @@
       "serve"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "2026-12-22T17:00": [
-        "The Washington Post"
-      ],
       "2026-12-22T22:00": [
         "The Washington Post"
       ],
@@ -3529,27 +1944,6 @@
   },
   {
     "signature": [
-      "alder",
-      "anoth",
-      "budge",
-      "last",
-      "mayor",
-      "propo",
-      "rebuk",
-      "resor",
-      "rival"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Block Club Chicago"
-      ],
-      "2026-12-22T17:00": [
-        "Block Club Chicago"
-      ]
-    }
-  },
-  {
-    "signature": [
       "580",
       "drive",
       "eastb",
@@ -3560,80 +1954,11 @@
       "shot"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ],
-      "2026-12-22T17:00": [
-        "CBS News"
-      ],
       "2026-12-22T22:00": [
         "CBS News"
       ],
       "2026-12-22T23:00": [
         "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "confi",
-      "gener",
-      "nicol",
-      "saphi",
-      "senat",
-      "surge",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "canad",
-      "fears",
-      "fled",
-      "found",
-      "missi",
-      "pilot",
-      "plane",
-      "prose",
-      "repor",
-      "russi",
-      "whose"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WCAX"
-      ],
-      "2026-12-22T17:00": [
-        "WCAX"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "again",
-      "among",
-      "death",
-      "decli",
-      "homel",
-      "main",
-      "one",
-      "portl",
-      "reaso"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "OregonLive.com"
-      ],
-      "2026-12-22T17:00": [
-        "OregonLive.com"
       ]
     }
   },
@@ -3661,48 +1986,6 @@
   },
   {
     "signature": [
-      "accou",
-      "arriv",
-      "child",
-      "elon",
-      "gives",
-      "kids",
-      "milli",
-      "musk'",
-      "share",
-      "space",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NPR"
-      ],
-      "2026-12-22T17:00": [
-        "NPR"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "100",
-      "anthr",
-      "day",
-      "first",
-      "nasda",
-      "sinks",
-      "stock"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Finance"
-      ]
-    }
-  },
-  {
-    "signature": [
       "ban",
       "drink",
       "feder",
@@ -3713,37 +1996,11 @@
       "thc"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Star Tribune"
-      ],
-      "2026-12-22T17:00": [
-        "Star Tribune"
-      ],
       "2026-12-22T22:00": [
         "Star Tribune"
       ],
       "2026-12-22T23:00": [
         "Star Tribune"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "alleg",
-      "detai",
-      "emerg",
-      "hire",
-      "indic",
-      "membe",
-      "murde",
-      "shiny"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Krebs on Security"
-      ],
-      "2026-12-22T17:00": [
-        "Krebs on Security"
       ]
     }
   },
@@ -3815,12 +2072,6 @@
       "showi"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hollywood Reporter"
-      ],
-      "2026-12-22T17:00": [
-        "The Hollywood Reporter"
-      ],
       "2026-12-23T20:00": [
         "WGN-TV"
       ]
@@ -3837,12 +2088,6 @@
       "termi"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Space"
-      ],
-      "2026-12-22T17:00": [
-        "Space"
-      ],
       "2026-12-22T23:00": [
         "Space"
       ],
@@ -3879,23 +2124,6 @@
   },
   {
     "signature": [
-      "'tita",
-      "barre",
-      "celin",
-      "deal",
-      "dion",
-      "melis",
-      "show",
-      "sound"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Deadline"
-      ]
-    }
-  },
-  {
-    "signature": [
       "china",
       "dune",
       "isn",
@@ -3906,38 +2134,8 @@
       "world"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Newsweek"
-      ],
-      "2026-12-22T17:00": [
-        "Newsweek"
-      ],
       "2026-12-22T22:00": [
         "Newsweek"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "clinc",
-      "conte",
-      "cowbo",
-      "divis",
-      "elimi",
-      "jagua",
-      "other",
-      "panth",
-      "playo",
-      "teams",
-      "week",
-      "while"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Sports"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Sports"
       ]
     }
   },
@@ -3958,12 +2156,6 @@
       "respo"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "MMA Fighting"
-      ],
-      "2026-12-22T17:00": [
-        "MMA Fighting"
-      ],
       "2026-12-22T22:00": [
         "MMA Fighting"
       ]
@@ -3982,12 +2174,6 @@
       "weste"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ],
-      "2026-12-22T17:00": [
-        "ESPN"
-      ],
       "2026-12-23T14:00": [
         "ESPN"
       ]
@@ -4017,24 +2203,6 @@
   },
   {
     "signature": [
-      "aston",
-      "chels",
-      "leagu",
-      "match",
-      "post",
-      "premi",
-      "ratin",
-      "react",
-      "villa"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "We Ain't Got No History"
-      ]
-    }
-  },
-  {
-    "signature": [
       "curry",
       "harde",
       "histo",
@@ -4049,104 +2217,11 @@
       "thomp"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Bleacher Report"
-      ],
-      "2026-12-22T17:00": [
-        "Bleacher Report"
-      ],
       "2026-12-23T05:00": [
         "Bleacher Report"
       ],
       "2026-12-23T14:00": [
         "Bleacher Report"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bounc",
-      "end's",
-      "helme",
-      "hides",
-      "kelce",
-      "mahom",
-      "off",
-      "pass",
-      "patri",
-      "swift",
-      "taylo",
-      "tight",
-      "travi"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Fox News"
-      ],
-      "2026-12-22T17:00": [
-        "Fox News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "athle",
-      "campb",
-      "case",
-      "coach",
-      "dan",
-      "himse",
-      "leadi",
-      "lions",
-      "stead",
-      "still",
-      "year"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "defen",
-      "insid",
-      "model",
-      "nordi",
-      "notic",
-      "rest",
-      "takes",
-      "total",
-      "world"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CNBC"
-      ],
-      "2026-12-22T17:00": [
-        "CNBC"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "advis",
-      "mount",
-      "press",
-      "retur",
-      "ukrai",
-      "zaluz"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Kyiv Independent"
-      ],
-      "2026-12-22T17:00": [
-        "The Kyiv Independent"
       ]
     }
   },
@@ -4166,12 +2241,6 @@
       "woman"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "PBS"
       ],
@@ -4218,130 +2287,8 @@
       "wildl"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hill"
-      ],
-      "2026-12-22T17:00": [
-        "The Hill"
-      ],
       "2026-12-23T05:00": [
         "The Hill"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "advoc",
-      "commu",
-      "depor",
-      "draws",
-      "group",
-      "ire",
-      "plan",
-      "refug",
-      "somal",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "chris",
-      "faces",
-      "heavy",
-      "iowa",
-      "issue",
-      "snowf",
-      "storm",
-      "warni",
-      "winte"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Des Moines Register"
-      ],
-      "2026-12-22T17:00": [
-        "The Des Moines Register"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "appro",
-      "chang",
-      "comin",
-      "congr",
-      "surve",
-      "swear",
-      "warra"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Verge"
-      ],
-      "2026-12-22T17:00": [
-        "The Verge"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "adams",
-      "beck",
-      "carso",
-      "davan",
-      "news",
-      "nfl",
-      "open",
-      "pract",
-      "rams",
-      "round",
-      "start",
-      "week",
-      "windo"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NFL.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bench",
-      "egreg",
-      "hille",
-      "leafs",
-      "maple",
-      "mista",
-      "nylan"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NHL.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "insid",
-      "irani",
-      "iraq",
-      "kills",
-      "painf",
-      "reven",
-      "strik",
-      "tehra",
-      "three",
-      "vows"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Guardian"
       ]
     }
   },
@@ -4362,12 +2309,6 @@
       "trump"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "AP News"
       ]
@@ -4386,12 +2327,6 @@
       "warn"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Al Jazeera"
-      ],
-      "2026-12-22T17:00": [
-        "Al Jazeera"
-      ],
       "2026-12-23T07:00": [
         "Al Jazeera"
       ],
@@ -4412,12 +2347,6 @@
       "ukrai"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-23T13:00": [
         "The New York Times"
       ]
@@ -4435,12 +2364,6 @@
       "sight"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Independent"
-      ],
-      "2026-12-22T17:00": [
-        "The Independent"
-      ],
       "2026-12-22T22:00": [
         "The Independent"
       ],
@@ -4463,12 +2386,6 @@
       "nucle"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T23:00": [
         "AP News"
       ],
@@ -4477,50 +2394,6 @@
       ],
       "2026-12-23T07:00": [
         "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "beati",
-      "bully",
-      "case",
-      "charg",
-      "fatal",
-      "fello",
-      "girls",
-      "indon",
-      "lawye",
-      "murde",
-      "stude"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ],
-      "2026-12-22T17:00": [
-        "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "busin",
-      "couri",
-      "east",
-      "far",
-      "froze",
-      "it's",
-      "local",
-      "russi",
-      "usual"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
       ]
     }
   },
@@ -4536,12 +2409,6 @@
       "ukrai"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Moscow Times"
-      ],
-      "2026-12-22T17:00": [
-        "The Moscow Times"
-      ],
       "2026-12-22T22:00": [
         "The Moscow Times"
       ],
@@ -4586,12 +2453,6 @@
       "tempo"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Washington Post"
-      ],
-      "2026-12-22T17:00": [
-        "The Washington Post"
-      ],
       "2026-12-22T22:00": [
         "The Washington Post"
       ],
@@ -4624,12 +2485,6 @@
       "zelen"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "POLITICO.eu"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-23T14:00": [
         "POLITICO.eu"
       ],
@@ -4643,6 +2498,9 @@
         "Military Times"
       ],
       "2026-12-24T11:00": [
+        "Military Times"
+      ],
+      "2026-12-24T18:00": [
         "Military Times"
       ]
     }
@@ -4662,12 +2520,6 @@
       "where"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-23T05:00": [
         "PBS"
       ],
@@ -4702,27 +2554,6 @@
   },
   {
     "signature": [
-      "anglo",
-      "ceo",
-      "chile",
-      "coppe",
-      "crisi",
-      "deepe",
-      "mine",
-      "rushe",
-      "spill"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Bloomberg.com"
-      ],
-      "2026-12-22T17:00": [
-        "Bloomberg.com"
-      ]
-    }
-  },
-  {
-    "signature": [
       "100",
       "coal",
       "impos",
@@ -4733,12 +2564,6 @@
       "used"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hill"
-      ],
-      "2026-12-22T17:00": [
-        "The Hill"
-      ],
       "2026-12-22T22:00": [
         "The Hill"
       ],
@@ -4779,28 +2604,6 @@
   },
   {
     "signature": [
-      "arres",
-      "blast",
-      "know",
-      "leban",
-      "offic",
-      "port",
-      "probe",
-      "secur",
-      "targe",
-      "unpre"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Al-Monitor"
-      ],
-      "2026-12-22T17:00": [
-        "Al-Monitor"
-      ]
-    }
-  },
-  {
-    "signature": [
       "2026'",
       "saw",
       "stran",
@@ -4808,12 +2611,6 @@
       "weath"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Weather Channel"
-      ],
-      "2026-12-22T17:00": [
-        "The Weather Channel"
-      ],
       "2026-12-22T22:00": [
         "The Weather Channel"
       ],
@@ -4846,12 +2643,6 @@
       "risin"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "AP News"
       ],
@@ -4884,12 +2675,6 @@
       "weapo"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Naval News"
-      ],
-      "2026-12-22T17:00": [
-        "Naval News"
-      ],
       "2026-12-23T13:00": [
         "Naval News"
       ]
@@ -4908,12 +2693,6 @@
       "minis"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "POLITICO.eu"
-      ],
-      "2026-12-22T17:00": [
-        "POLITICO.eu"
-      ],
       "2026-12-22T23:00": [
         "POLITICO.eu"
       ],
@@ -4937,54 +2716,11 @@
       "sheik"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Economic Times"
-      ],
-      "2026-12-22T17:00": [
-        "The Economic Times"
-      ],
       "2026-12-23T13:00": [
         "The Economic Times"
       ],
       "2026-12-23T14:00": [
         "The Economic Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "archa",
-      "buria",
-      "disco",
-      "egypt",
-      "king",
-      "linke",
-      "ramse",
-      "shaft",
-      "son"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "agree",
-      "chall",
-      "giorg",
-      "italy",
-      "left",
-      "melon",
-      "platf"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Financial Times"
       ]
     }
   },
@@ -5007,9 +2743,6 @@
       "woman"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ],
@@ -5055,33 +2788,8 @@
       "son"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
-      ],
       "2026-12-23T05:00": [
         "Reuters"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "afgha",
-      "attac",
-      "camp",
-      "hosta",
-      "india",
-      "inves",
-      "kille",
-      "links",
-      "minin",
-      "pakis"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "PBS"
       ]
     }
   },
@@ -5097,12 +2805,6 @@
       "warti"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "POLITICO.eu"
-      ],
-      "2026-12-22T17:00": [
-        "POLITICO.eu"
-      ],
       "2026-12-22T22:00": [
         "POLITICO.eu"
       ],
@@ -5128,103 +2830,6 @@
   },
   {
     "signature": [
-      "brazi",
-      "carri",
-      "death",
-      "fight",
-      "indig",
-      "land",
-      "movem",
-      "raoni",
-      "right"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "age",
-      "could",
-      "docto",
-      "every",
-      "habit",
-      "healt",
-      "hurt",
-      "these",
-      "warn",
-      "you",
-      "your"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Cleveland.com"
-      ],
-      "2026-12-22T17:00": [
-        "Cleveland.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "activ",
-      "cuba",
-      "escal",
-      "havan",
-      "milit",
-      "near",
-      "ramps",
-      "tensi"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "befor",
-      "hegse",
-      "janua",
-      "panel",
-      "senat",
-      "summo",
-      "testi"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "belov",
-      "closi",
-      "colle",
-      "last",
-      "won"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
       "chaos",
       "eisen",
       "fell",
@@ -5238,39 +2843,11 @@
       "trump"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News"
-      ],
-      "2026-12-22T17:00": [
-        "NBC News"
-      ],
       "2026-12-22T22:00": [
         "NBC News"
       ],
       "2026-12-22T23:00": [
         "NBC News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "2028",
-      "body",
-      "john",
-      "man",
-      "mcent",
-      "rubio",
-      "stirs",
-      "troub",
-      "trump",
-      "vance"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Hill"
-      ],
-      "2026-12-22T17:00": [
-        "The Hill"
       ]
     }
   },
@@ -5288,12 +2865,6 @@
       "trump"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-24T01:00": [
         "PBS"
       ],
@@ -5322,13 +2893,6 @@
       "year"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News",
-        "New York Post"
-      ],
-      "2026-12-22T17:00": [
-        "NBC News"
-      ],
       "2026-12-22T22:00": [
         "NBC News"
       ],
@@ -5357,12 +2921,6 @@
       "stall"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NPR"
-      ],
-      "2026-12-22T17:00": [
-        "NPR"
-      ],
       "2026-12-22T22:00": [
         "NPR"
       ],
@@ -5388,12 +2946,6 @@
       "tarma"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ],
@@ -5421,12 +2973,6 @@
       "weeke"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Guardian"
-      ],
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ],
       "2026-12-22T22:00": [
         "The Guardian"
       ],
@@ -5449,111 +2995,6 @@
   },
   {
     "signature": [
-      "defen",
-      "ernst",
-      "exclu",
-      "final",
-      "joni",
-      "missi",
-      "repla",
-      "secre",
-      "sen"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Semafor"
-      ],
-      "2026-12-22T17:00": [
-        "Semafor"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "chief",
-      "democ",
-      "elect",
-      "email",
-      "legal",
-      "pre",
-      "quest",
-      "secur",
-      "senat",
-      "socia"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ],
-      "2026-12-22T17:00": [
-        "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "court",
-      "feder",
-      "found",
-      "guilt",
-      "pilde",
-      "plead",
-      "santa",
-      "stefa"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ],
-      "2026-12-22T17:00": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "chris",
-      "faces",
-      "freez",
-      "here'",
-      "sever",
-      "snow",
-      "storm",
-      "texas",
-      "where"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Chron"
-      ],
-      "2026-12-22T17:00": [
-        "Chron"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "board",
-      "consi",
-      "decid",
-      "frank",
-      "hilde",
-      "jodi",
-      "next",
-      "parol",
-      "relea",
-      "ruby",
-      "utah",
-      "when"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Salt Lake Tribune"
-      ]
-    }
-  },
-  {
-    "signature": [
       "attac",
       "call",
       "dayti",
@@ -5568,279 +3009,11 @@
       "withi"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Los Angeles Times"
-      ],
-      "2026-12-22T17:00": [
-        "Los Angeles Times"
-      ],
       "2026-12-22T22:00": [
         "Los Angeles Times"
       ],
       "2026-12-22T23:00": [
         "Los Angeles Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "commu",
-      "extra",
-      "forec",
-      "morni",
-      "slick",
-      "weste"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Seattle Times"
-      ],
-      "2026-12-22T17:00": [
-        "The Seattle Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "attac",
-      "aware",
-      "eisen",
-      "iran",
-      "israe",
-      "netan",
-      "not",
-      "plan"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Politico"
-      ],
-      "2026-12-22T17:00": [
-        "Politico"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ameri",
-      "china",
-      "disru",
-      "latin",
-      "revoc",
-      "stop",
-      "ties",
-      "visa",
-      "warns"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Reuters"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "death",
-      "docto",
-      "dogs",
-      "maule",
-      "pack",
-      "pione",
-      "rural",
-      "wild"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Independent"
-      ],
-      "2026-12-22T17:00": [
-        "The Independent"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "aim",
-      "anoth",
-      "breez",
-      "chris",
-      "eve",
-      "mount",
-      "rain",
-      "seatt",
-      "snow",
-      "storm",
-      "takes",
-      "winds"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Emerald City Weather Blog"
-      ],
-      "2026-12-22T17:00": [
-        "Emerald City Weather Blog"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "alleg",
-      "discl",
-      "docto",
-      "fired",
-      "medic",
-      "patie",
-      "poten",
-      "pregn",
-      "presc",
-      "risks",
-      "witho",
-      "york"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "ABC News - Breaking News, Latest News and Videos"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "erika",
-      "humil",
-      "kirk",
-      "maga",
-      "photo",
-      "revea",
-      "truth",
-      "turns"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Daily Beast"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bill",
-      "court",
-      "every",
-      "give",
-      "limit",
-      "nomin",
-      "presi",
-      "set",
-      "slotk",
-      "supre",
-      "term",
-      "would",
-      "year",
-      "years"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS News"
-      ],
-      "2026-12-22T17:00": [
-        "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "blog",
-      "city",
-      "first",
-      "kansa",
-      "possi",
-      "seaso",
-      "see",
-      "snow",
-      "thund",
-      "weath"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "KMBC"
-      ],
-      "2026-12-22T17:00": [
-        "KMBC"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "commu",
-      "crash",
-      "durin",
-      "fatal",
-      "morni",
-      "numer",
-      "polic",
-      "snowy"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WMUR"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "1st",
-      "charg",
-      "damag",
-      "gover",
-      "him",
-      "olymp",
-      "pool",
-      "refle",
-      "step",
-      "suing",
-      "takes",
-      "towar"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "healt",
-      "immig",
-      "insur",
-      "legal",
-      "losin",
-      "thous"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "allie",
-      "black",
-      "inmat",
-      "long",
-      "pardo",
-      "rejec",
-      "servi",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
       ]
     }
   },
@@ -5856,9 +3029,6 @@
       "slamm"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "San Francisco Chronicle"
-      ],
       "2026-12-22T23:00": [
         "San Francisco Chronicle"
       ],
@@ -5867,47 +3037,6 @@
       ],
       "2026-12-23T14:00": [
         "San Francisco Chronicle"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bill",
-      "chip",
-      "desk",
-      "expor",
-      "heads",
-      "leadi",
-      "lower",
-      "nvidi",
-      "secto",
-      "sinks",
-      "stock",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Finance"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "100",
-      "back",
-      "chip",
-      "commi",
-      "huang",
-      "jense",
-      "preve",
-      "smugg"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WSJ"
       ]
     }
   },
@@ -5923,12 +3052,6 @@
       "while"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ],
@@ -5943,48 +3066,6 @@
       ],
       "2026-12-23T14:00": [
         "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "blava",
-      "brian",
-      "comca",
-      "len",
-      "rober",
-      "selli",
-      "stake",
-      "versa"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Deadline"
-      ],
-      "2026-12-22T17:00": [
-        "Deadline"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "500",
-      "comp",
-      "faces",
-      "fall",
-      "ind",
-      "nasda",
-      "press",
-      "rally",
-      "renew",
-      "tech"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Seeking Alpha"
-      ],
-      "2026-12-22T17:00": [
-        "Seeking Alpha"
       ]
     }
   },
@@ -6005,12 +3086,6 @@
       "why"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NPR"
-      ],
-      "2026-12-22T17:00": [
-        "NPR"
-      ],
       "2026-12-22T22:00": [
         "NPR"
       ],
@@ -6060,12 +3135,6 @@
       "updat"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Space"
-      ],
-      "2026-12-22T17:00": [
-        "Space"
-      ],
       "2026-12-22T22:00": [
         "Space"
       ]
@@ -6083,12 +3152,6 @@
       "losse"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "marketscreener.com"
-      ],
-      "2026-12-22T17:00": [
-        "marketscreener.com"
-      ],
       "2026-12-22T22:00": [
         "marketscreener.com"
       ],
@@ -6097,28 +3160,6 @@
       ],
       "2026-12-23T13:00": [
         "marketscreener.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "claus",
-      "coal",
-      "could",
-      "final",
-      "marke",
-      "rally",
-      "retur",
-      "santa",
-      "stock",
-      "years"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Finance"
       ]
     }
   },
@@ -6136,12 +3177,6 @@
       "witch"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Business Insider"
-      ],
-      "2026-12-22T17:00": [
-        "Business Insider"
-      ],
       "2026-12-22T22:00": [
         "Business Insider"
       ],
@@ -6177,57 +3212,11 @@
       "wealt"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Politico"
-      ],
-      "2026-12-22T17:00": [
-        "Politico"
-      ],
       "2026-12-22T22:00": [
         "Politico"
       ],
       "2026-12-22T23:00": [
         "Politico"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "aren",
-      "boss",
-      "fake",
-      "fraud",
-      "inter",
-      "invoi",
-      "radia",
-      "world"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Bloomberg.com"
-      ],
-      "2026-12-22T17:00": [
-        "Bloomberg.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "agent",
-      "insta",
-      "lates",
-      "misbe",
-      "organ",
-      "poetr",
-      "weddi",
-      "write"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NPR"
-      ],
-      "2026-12-22T17:00": [
-        "NPR"
       ]
     }
   },
@@ -6243,12 +3232,6 @@
       "price"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ],
-      "2026-12-22T17:00": [
-        "Reuters"
-      ],
       "2026-12-22T22:00": [
         "Yahoo Finance"
       ],
@@ -6275,12 +3258,6 @@
       "stron"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hacker News"
-      ],
-      "2026-12-22T17:00": [
-        "The Hacker News"
-      ],
       "2026-12-22T22:00": [
         "The Hacker News"
       ],
@@ -6314,12 +3291,6 @@
       "usc"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Washington Post"
-      ],
-      "2026-12-22T17:00": [
-        "The Washington Post"
-      ],
       "2026-12-22T22:00": [
         "The Washington Post"
       ],
@@ -6341,12 +3312,6 @@
       "sourc"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "CNBC"
-      ],
-      "2026-12-22T17:00": [
-        "CNBC"
-      ],
       "2026-12-22T22:00": [
         "CNBC"
       ],
@@ -6377,38 +3342,11 @@
       "york"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Electrek"
-      ],
-      "2026-12-22T17:00": [
-        "Electrek"
-      ],
       "2026-12-22T22:00": [
         "Electrek"
       ],
       "2026-12-22T23:00": [
         "Electrek"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ast",
-      "asts",
-      "deal",
-      "joint",
-      "rocke",
-      "space",
-      "stock",
-      "ventu",
-      "wirel"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "TipRanks"
-      ],
-      "2026-12-22T17:00": [
-        "TipRanks"
       ]
     }
   },
@@ -6428,37 +3366,11 @@
       "work"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Variety"
-      ],
-      "2026-12-22T17:00": [
-        "Variety"
-      ],
       "2026-12-22T22:00": [
         "Variety"
       ],
       "2026-12-22T23:00": [
         "Variety"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "489m",
-      "cheap",
-      "costc",
-      "gets",
-      "here'",
-      "refun",
-      "tarif",
-      "what'"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "USA Today"
-      ],
-      "2026-12-22T17:00": [
-        "USA Today"
       ]
     }
   },
@@ -6474,53 +3386,11 @@
       "wreat"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-22T22:00": [
         "The New York Times"
       ],
       "2026-12-22T23:00": [
         "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "borro",
-      "days",
-      "inter",
-      "loan",
-      "lock",
-      "rate",
-      "reduc",
-      "stude"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WAFB"
-      ],
-      "2026-12-22T17:00": [
-        "WAFB"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "amazo",
-      "deal",
-      "energ",
-      "light",
-      "nucle",
-      "stock",
-      "vistr"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
       ]
     }
   },
@@ -6538,12 +3408,6 @@
       "test"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ],
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-22T22:00": [
         "AP News"
       ],
@@ -6564,73 +3428,11 @@
       "wrap"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Oaklandside"
-      ],
-      "2026-12-22T17:00": [
-        "The Oaklandside"
-      ],
       "2026-12-23T05:00": [
         "The Oaklandside"
       ],
       "2026-12-23T07:00": [
         "The Oaklandside"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "analo",
-      "auto",
-      "cost",
-      "low",
-      "picku",
-      "produ",
-      "slate",
-      "start",
-      "truck"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "TechCrunch"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "autop",
-      "crash",
-      "decap",
-      "lawsu",
-      "owner",
-      "semit",
-      "tesla",
-      "widow"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "apple",
-      "claim",
-      "day",
-      "iphon",
-      "last",
-      "owner",
-      "settl",
-      "smart",
-      "today"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Tech"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Tech"
       ]
     }
   },
@@ -6650,94 +3452,8 @@
       "year"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo Finance"
-      ],
       "2026-12-23T13:00": [
         "Yahoo Finance"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "160b",
-      "buffe",
-      "chama",
-      "copyi",
-      "failu",
-      "fathe",
-      "palih",
-      "roast",
-      "testa",
-      "would"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo Finance"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "chip",
-      "day",
-      "drops",
-      "nvidi",
-      "other",
-      "stock",
-      "strea",
-      "stree",
-      "threa",
-      "wall",
-      "winni"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "AP News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "actio",
-      "defea",
-      "epic",
-      "first",
-      "game",
-      "ganon",
-      "legen",
-      "link",
-      "live",
-      "look",
-      "movie",
-      "team",
-      "trail",
-      "video",
-      "zelda"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Variety"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "break",
-      "britn",
-      "doc",
-      "justi",
-      "she",
-      "silen",
-      "spear",
-      "timbe"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "USA Today"
       ]
     }
   },
@@ -6756,12 +3472,6 @@
       "still"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Los Angeles Times"
-      ],
-      "2026-12-22T17:00": [
-        "Los Angeles Times"
-      ],
       "2026-12-22T22:00": [
         "Los Angeles Times"
       ],
@@ -6788,12 +3498,6 @@
       "trail"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Billboard"
-      ],
-      "2026-12-22T17:00": [
-        "Billboard"
-      ],
       "2026-12-22T22:00": [
         "E! News"
       ],
@@ -6816,56 +3520,6 @@
   },
   {
     "signature": [
-      "aboar",
-      "carl",
-      "crawl",
-      "direc",
-      "dunge",
-      "getti",
-      "movie",
-      "offic",
-      "taika",
-      "waiti"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Empire"
-      ],
-      "2026-12-22T17:00": [
-        "Empire"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "black",
-      "dead",
-      "dwayn",
-      "end",
-      "entry",
-      "franc",
-      "hart",
-      "jack",
-      "johns",
-      "juman",
-      "kevin",
-      "like",
-      "more",
-      "open",
-      "revie",
-      "road"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Hollywood Reporter"
-      ],
-      "2026-12-22T17:00": [
-        "The Hollywood Reporter"
-      ]
-    }
-  },
-  {
-    "signature": [
       "backl",
       "conte",
       "faces",
@@ -6876,33 +3530,11 @@
       "slop"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Hollywood Reporter"
-      ],
-      "2026-12-22T17:00": [
-        "The Hollywood Reporter"
-      ],
       "2026-12-23T13:00": [
         "The Hollywood Reporter"
       ],
       "2026-12-23T14:00": [
         "The Hollywood Reporter"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "aveng",
-      "creat",
-      "deadp",
-      "dooms",
-      "roast",
-      "wade",
-      "wilso"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Comic Book Resources"
       ]
     }
   },
@@ -6919,12 +3551,6 @@
       "ticke"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "F4W/WON"
-      ],
-      "2026-12-22T17:00": [
-        "F4W/WON"
-      ],
       "2026-12-22T22:00": [
         "F4W/WON"
       ],
@@ -6950,12 +3576,6 @@
       "timot"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Politico"
-      ],
-      "2026-12-22T17:00": [
-        "Politico"
-      ],
       "2026-12-22T22:00": [
         "Politico"
       ],
@@ -6977,12 +3597,6 @@
       "three"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The Guardian"
-      ],
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ],
       "2026-12-22T22:00": [
         "The Guardian"
       ],
@@ -7012,12 +3626,6 @@
       "sitco"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Fox News"
-      ],
-      "2026-12-22T17:00": [
-        "Fox News"
-      ],
       "2026-12-22T22:00": [
         "Fox News"
       ],
@@ -7046,12 +3654,6 @@
       "train"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Fox News"
-      ],
-      "2026-12-22T17:00": [
-        "Fox News"
-      ],
       "2026-12-22T22:00": [
         "Fox News"
       ],
@@ -7077,12 +3679,6 @@
       "warm"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Deadline"
-      ],
-      "2026-12-22T17:00": [
-        "Deadline"
-      ],
       "2026-12-22T22:00": [
         "Deadline"
       ],
@@ -7118,12 +3714,6 @@
       "trip"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Yahoo"
-      ],
-      "2026-12-22T17:00": [
-        "Yahoo"
-      ],
       "2026-12-22T23:00": [
         "Yahoo"
       ],
@@ -7135,43 +3725,6 @@
       ],
       "2026-12-23T13:00": [
         "Yahoo"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "aggre",
-      "befor",
-      "divor",
-      "joe",
-      "kids",
-      "manga",
-      "sof",
-      "tried",
-      "verga",
-      "wife"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "InStyle"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "field",
-      "kind",
-      "natha",
-      "rise",
-      "sex",
-      "symbo"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WSJ"
-      ],
-      "2026-12-22T17:00": [
-        "WSJ"
       ]
     }
   },
@@ -7190,12 +3743,6 @@
       "week"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Billboard"
-      ],
-      "2026-12-22T17:00": [
-        "Billboard"
-      ],
       "2026-12-22T22:00": [
         "Billboard"
       ],
@@ -7218,28 +3765,6 @@
   },
   {
     "signature": [
-      "card",
-      "chris",
-      "diffe",
-      "famil",
-      "kind",
-      "portr",
-      "princ",
-      "share",
-      "six",
-      "wales"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Harper's BAZAAR"
-      ],
-      "2026-12-22T17:00": [
-        "Harper's BAZAAR"
-      ]
-    }
-  },
-  {
-    "signature": [
       "bangs",
       "date",
       "debut",
@@ -7255,108 +3780,11 @@
       "trans"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "E! News"
-      ],
       "2026-12-22T22:00": [
         "E! News"
       ],
       "2026-12-22T23:00": [
         "E! News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "colli",
-      "emily",
-      "leave",
-      "lily",
-      "paris",
-      "pushe"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Newser"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "canno",
-      "fun",
-      "girlf",
-      "kids",
-      "nick",
-      "three"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Free Press"
-      ],
-      "2026-12-22T17:00": [
-        "The Free Press"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "andy",
-      "attem",
-      "defen",
-      "field",
-      "final",
-      "goal",
-      "justi",
-      "made",
-      "reid",
-      "tucke",
-      "warmu",
-      "yarde"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "lists",
-      "nfl",
-      "offse",
-      "plus",
-      "power",
-      "ranki",
-      "stack",
-      "teams",
-      "week",
-      "wish"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "congr",
-      "footb",
-      "looph",
-      "miami",
-      "nil",
-      "one",
-      "poten",
-      "spend",
-      "spree"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "USA Today"
       ]
     }
   },
@@ -7372,12 +3800,6 @@
       "ultim"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ],
       "2026-12-23T05:00": [
         "The New York Times"
       ],
@@ -7405,12 +3827,6 @@
       "youth"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ],
       "2026-12-23T13:00": [
         "CBS Sports"
       ]
@@ -7432,12 +3848,6 @@
       "toppl"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "CBS Sports"
-      ],
-      "2026-12-22T17:00": [
-        "CBS Sports"
-      ],
       "2026-12-22T23:00": [
         "CBS Sports"
       ],
@@ -7460,12 +3870,6 @@
       "way"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Silver Screen and Roll"
-      ],
-      "2026-12-22T17:00": [
-        "Silver Screen and Roll"
-      ],
       "2026-12-22T22:00": [
         "Silver Screen and Roll"
       ],
@@ -7496,12 +3900,6 @@
       "years"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ],
       "2026-12-22T22:00": [
         "NBC Sports"
       ],
@@ -7528,33 +3926,8 @@
       "warns"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ],
-      "2026-12-22T17:00": [
-        "ESPN"
-      ],
       "2026-12-22T22:00": [
         "ESPN"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "becau",
-      "calls",
-      "cours",
-      "does",
-      "howar",
-      "mccar",
-      "mike",
-      "mista",
-      "phil",
-      "steel"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "SB Nation"
       ]
     }
   },
@@ -7568,12 +3941,6 @@
       "siege"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "RACER - Racing News"
-      ],
-      "2026-12-22T17:00": [
-        "RACER - Racing News"
-      ],
       "2026-12-22T22:00": [
         "RACER - Racing News"
       ],
@@ -7599,12 +3966,6 @@
       "winni"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Fear The Sword"
-      ],
-      "2026-12-22T17:00": [
-        "Fear The Sword"
-      ],
       "2026-12-22T22:00": [
         "Fear The Sword"
       ],
@@ -7621,67 +3982,6 @@
   },
   {
     "signature": [
-      "'laug",
-      "at'",
-      "dana",
-      "emeli",
-      "fedor",
-      "fight",
-      "milli",
-      "offer",
-      "ufc",
-      "white"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "MMA Junkie"
-      ],
-      "2026-12-22T17:00": [
-        "MMA Junkie"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bronc",
-      "comeb",
-      "duds",
-      "impor",
-      "raide",
-      "studs",
-      "win"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Broncos Wire"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "amon",
-      "brown",
-      "campb",
-      "dan",
-      "espec",
-      "good",
-      "injur",
-      "news",
-      "playo",
-      "recei",
-      "rib"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
       "bryce",
       "fits",
       "michi",
@@ -7691,52 +3991,8 @@
       "under"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ],
       "2026-12-22T23:00": [
         "ESPN"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ankle",
-      "eagle",
-      "high",
-      "joe",
-      "likel",
-      "line",
-      "mckee",
-      "milto",
-      "repor",
-      "rest",
-      "seaso",
-      "sprai",
-      "start",
-      "tanne"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NFL.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bears",
-      "blown",
-      "first",
-      "injur",
-      "lead",
-      "more",
-      "much",
-      "quart",
-      "takes"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Windy City Gridiron"
       ]
     }
   },
@@ -7750,9 +4006,6 @@
       "win"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Milwaukee Journal Sentinel"
-      ],
       "2026-12-22T22:00": [
         "Milwaukee Journal Sentinel"
       ],
@@ -7775,45 +4028,6 @@
   },
   {
     "signature": [
-      "befor",
-      "facin",
-      "hush",
-      "injur",
-      "rams",
-      "seaha",
-      "short",
-      "stay",
-      "week"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The Seattle Times"
-      ],
-      "2026-12-22T17:00": [
-        "The Seattle Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "again",
-      "calif",
-      "conte",
-      "daily",
-      "draft",
-      "fanta",
-      "files",
-      "lawsu",
-      "sport"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "ESPN"
-      ]
-    }
-  },
-  {
-    "signature": [
       "celti",
       "champ",
       "doubl",
@@ -7825,12 +4039,6 @@
       "rooki"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "NESN"
-      ],
-      "2026-12-22T17:00": [
-        "NESN"
-      ],
       "2026-12-22T22:00": [
         "NESN"
       ],
@@ -7853,143 +4061,8 @@
       "weekl"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "247Sports"
-      ],
       "2026-12-23T13:00": [
         "247Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "betti",
-      "bills",
-      "bronc",
-      "chris",
-      "early",
-      "every",
-      "favor",
-      "game",
-      "lines",
-      "nfl",
-      "odds",
-      "showd",
-      "week"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "CBS Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "2027",
-      "athle",
-      "best",
-      "boast",
-      "canad",
-      "five",
-      "junio",
-      "nhl",
-      "prosp",
-      "ranki",
-      "tourn",
-      "world"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "The New York Times"
-      ],
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "attam",
-      "big",
-      "chief",
-      "ditch",
-      "field",
-      "gave",
-      "goal",
-      "hit",
-      "last",
-      "mahom",
-      "patri"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ankle",
-      "brown",
-      "chase",
-      "doubt",
-      "due",
-      "repor",
-      "sprai",
-      "statu",
-      "week"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "NBC Sports"
-      ],
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "alleg",
-      "bowl",
-      "fans",
-      "heel",
-      "mayo",
-      "recen",
-      "tar",
-      "torn",
-      "unc"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "WRAL"
-      ],
-      "2026-12-22T17:00": [
-        "WRAL"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "aikma",
-      "befor",
-      "chief",
-      "devit",
-      "fame",
-      "hall",
-      "jab",
-      "show",
-      "steal",
-      "stuns",
-      "tommy",
-      "troy"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "Fox News"
-      ],
-      "2026-12-22T17:00": [
-        "Fox News"
       ]
     }
   },
@@ -8004,12 +4077,6 @@
       "unbel"
     ],
     "buckets": {
-      "2026-12-22T16:00": [
-        "Democrat and Chronicle"
-      ],
-      "2026-12-22T17:00": [
-        "Democrat and Chronicle"
-      ],
       "2026-12-22T22:00": [
         "Democrat and Chronicle"
       ],
@@ -8021,25 +4088,6 @@
       ],
       "2026-12-23T07:00": [
         "Democrat and Chronicle"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bucky",
-      "bucs",
-      "deliv",
-      "irvin",
-      "jason",
-      "licht",
-      "state"
-    ],
-    "buckets": {
-      "2026-12-22T16:00": [
-        "JoeBucsFan.com"
-      ],
-      "2026-12-22T17:00": [
-        "JoeBucsFan.com"
       ]
     }
   },
@@ -8061,9 +4109,6 @@
       "three"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Euronews.com"
-      ],
       "2026-12-23T05:00": [
         "The Independent"
       ],
@@ -8088,31 +4133,11 @@
       "won't"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "CBS News"
-      ],
       "2026-12-23T13:00": [
         "CBS News"
       ],
       "2026-12-23T14:00": [
         "CBS News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "again",
-      "agree",
-      "count",
-      "europ",
-      "fail",
-      "indus",
-      "made",
-      "rules"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "POLITICO.eu"
       ]
     }
   },
@@ -8129,9 +4154,6 @@
       "pakis"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Al Jazeera"
-      ],
       "2026-12-23T05:00": [
         "Al Jazeera"
       ],
@@ -8143,59 +4165,6 @@
       ],
       "2026-12-23T14:00": [
         "Al Jazeera"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "failu",
-      "revea",
-      "scale",
-      "stagg",
-      "swamp",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The Daily Beast"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "bay",
-      "cuba",
-      "drill",
-      "guant",
-      "holds",
-      "milit",
-      "near",
-      "rises",
-      "tensi"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Reuters"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "advis",
-      "coast",
-      "flood",
-      "orego",
-      "promp",
-      "safet",
-      "tide",
-      "warni",
-      "watch",
-      "wave",
-      "whale"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "KATU"
       ]
     }
   },
@@ -8214,9 +4183,6 @@
       "weigh"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "MPR News"
-      ],
       "2026-12-22T22:00": [
         "MPR News"
       ],
@@ -8225,43 +4191,6 @@
       ],
       "2026-12-23T05:00": [
         "MPR News"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "100",
-      "calif",
-      "cars",
-      "condi",
-      "hail",
-      "highw",
-      "mount",
-      "nearl",
-      "slam",
-      "snowy",
-      "trapp",
-      "white"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "New York Post"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "adead",
-      "boat",
-      "capsi",
-      "capta",
-      "guilt",
-      "misco",
-      "plead"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The New York Times"
       ]
     }
   },
@@ -8277,9 +4206,6 @@
       "seat"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "AP News"
-      ],
       "2026-12-23T05:00": [
         "PBS"
       ],
@@ -8288,92 +4214,6 @@
       ],
       "2026-12-23T13:00": [
         "PBS"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "ameri",
-      "days",
-      "food",
-      "power",
-      "prepa",
-      "state",
-      "told",
-      "water",
-      "witho"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Newsweek"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "accus",
-      "conse",
-      "fires",
-      "gyn",
-      "hospi",
-      "meds",
-      "patie",
-      "presc",
-      "queen",
-      "risky",
-      "witho"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "FOX 5 New York"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "desan",
-      "disas",
-      "flori",
-      "fund",
-      "immig",
-      "reple",
-      "spent",
-      "trump"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Politico"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "alleg",
-      "chine",
-      "indiv",
-      "influ",
-      "revok",
-      "visas"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The Hill"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "being",
-      "cast",
-      "immig",
-      "legal",
-      "medic",
-      "off",
-      "thous"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The New York Times"
       ]
     }
   },
@@ -8388,45 +4228,11 @@
       "succe"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Bloomberg.com"
-      ],
       "2026-12-22T22:00": [
         "Bloomberg.com"
       ],
       "2026-12-22T23:00": [
         "Bloomberg.com"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "confi",
-      "consu",
-      "decem",
-      "falls",
-      "marke",
-      "sello",
-      "stock"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Yahoo Finance"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "big",
-      "borro",
-      "boss",
-      "disne",
-      "playb",
-      "tech'"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Business Insider"
       ]
     }
   },
@@ -8441,9 +4247,6 @@
       "wheel"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "USA Today"
-      ],
       "2026-12-22T22:00": [
         "USA Today"
       ],
@@ -8465,9 +4268,6 @@
       "years"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ],
       "2026-12-22T22:00": [
         "The Guardian"
       ],
@@ -8490,24 +4290,6 @@
   },
   {
     "signature": [
-      "acces",
-      "dolla",
-      "front",
-      "hundr",
-      "milli",
-      "model",
-      "opena",
-      "secre",
-      "selli"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Futurism"
-      ]
-    }
-  },
-  {
-    "signature": [
       "altma",
       "boom",
       "bunke",
@@ -8522,9 +4304,6 @@
       "valle"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Fox Business"
-      ],
       "2026-12-22T22:00": [
         "Fox Business"
       ],
@@ -8533,62 +4312,6 @@
       ],
       "2026-12-23T05:00": [
         "Fox Business"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "000",
-      "elect",
-      "it's",
-      "just",
-      "offic",
-      "produ",
-      "slate",
-      "truck",
-      "went"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "InsideEVs"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "first",
-      "games",
-      "legen",
-      "movie",
-      "relea",
-      "trail",
-      "zelda"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "alrea",
-      "backl",
-      "chief",
-      "city",
-      "clip",
-      "draws",
-      "enoug",
-      "fans",
-      "game",
-      "kansa",
-      "nfl",
-      "swift",
-      "taylo"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Yahoo Sports"
       ]
     }
   },
@@ -8606,9 +4329,6 @@
       "wasn"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "TODAY.com"
-      ],
       "2026-12-22T22:00": [
         "TODAY.com"
       ],
@@ -8634,23 +4354,6 @@
   },
   {
     "signature": [
-      "'aven",
-      "47m",
-      "box",
-      "cross",
-      "dooms",
-      "monda",
-      "offic",
-      "recor"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Deadline"
-      ]
-    }
-  },
-  {
-    "signature": [
       "a24",
       "box",
       "bros",
@@ -8666,69 +4369,11 @@
       "year"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Variety"
-      ],
       "2026-12-22T22:00": [
         "Variety"
       ],
       "2026-12-22T23:00": [
         "Variety"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "belie",
-      "doesn",
-      "forev",
-      "joe",
-      "last",
-      "manga",
-      "marri",
-      "meant",
-      "sof",
-      "verga"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Yahoo"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "befor",
-      "chief",
-      "chore",
-      "comme",
-      "game",
-      "pregn",
-      "rumor",
-      "swift",
-      "taylo"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Yahoo"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "conne",
-      "drove",
-      "famou",
-      "fleei",
-      "frien",
-      "holly",
-      "jerry",
-      "revea",
-      "why"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Page Six"
       ]
     }
   },
@@ -8744,9 +4389,6 @@
       "tomat"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Forbes"
-      ],
       "2026-12-22T22:00": [
         "Yahoo"
       ],
@@ -8784,9 +4426,6 @@
       "suppo"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "BroadwayWorld"
-      ],
       "2026-12-22T22:00": [
         "BroadwayWorld"
       ],
@@ -8809,50 +4448,6 @@
   },
   {
     "signature": [
-      "dad",
-      "ditch",
-      "dress",
-      "hairs",
-      "lace",
-      "look",
-      "north",
-      "rare",
-      "renew",
-      "ruffl",
-      "signa",
-      "vow",
-      "west",
-      "white"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "InStyle"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "athle",
-      "climb",
-      "gifts",
-      "hand",
-      "holid",
-      "lions",
-      "nfl",
-      "panth",
-      "power",
-      "ranki",
-      "seaha",
-      "week"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The New York Times"
-      ]
-    }
-  },
-  {
-    "signature": [
       "bronc",
       "flexe",
       "footb",
@@ -8866,32 +4461,8 @@
       "week"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ],
       "2026-12-23T14:00": [
         "The Boston Globe"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "act",
-      "ahead",
-      "chall",
-      "colle",
-      "here",
-      "next",
-      "passa",
-      "prote",
-      "senat",
-      "signi",
-      "sport",
-      "what'"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Yahoo Sports"
       ]
     }
   },
@@ -8908,9 +4479,6 @@
       "raven"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "ESPN"
-      ],
       "2026-12-22T22:00": [
         "ESPN"
       ]
@@ -8929,26 +4497,8 @@
       "team"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "The Guardian"
-      ],
       "2026-12-22T23:00": [
         "The Guardian"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "fanta",
-      "footb",
-      "ranki",
-      "riser",
-      "sleep",
-      "week"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "USA Today"
       ]
     }
   },
@@ -8967,28 +4517,8 @@
       "week"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "ESPN"
-      ],
       "2026-12-22T22:00": [
         "ESPN"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "check",
-      "comin",
-      "comma",
-      "harsh",
-      "long",
-      "reali",
-      "time",
-      "washi"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Hogs Haven"
       ]
     }
   },
@@ -9005,9 +4535,6 @@
       "week"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "NBC Sports"
-      ],
       "2026-12-22T22:00": [
         "NBC Sports"
       ],
@@ -9045,35 +4572,11 @@
       "work"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Bleacher Nation"
-      ],
       "2026-12-22T22:00": [
         "Bleacher Nation"
       ],
       "2026-12-23T13:00": [
         "Bleacher Nation"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "back",
-      "defen",
-      "fresh",
-      "leads",
-      "natio",
-      "pitt",
-      "row",
-      "servi",
-      "thomp",
-      "title",
-      "trini",
-      "volle"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "247Sports"
       ]
     }
   },
@@ -9087,47 +4590,8 @@
       "way"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Bleeding Green Nation"
-      ],
       "2026-12-22T22:00": [
         "Bleeding Green Nation"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "chang",
-      "coach",
-      "contr",
-      "could",
-      "diffi",
-      "lucra",
-      "make",
-      "mccar",
-      "mike",
-      "steel"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "Behind the Steel Curtain"
-      ]
-    }
-  },
-  {
-    "signature": [
-      "athle",
-      "chels",
-      "consi",
-      "gotha",
-      "janua",
-      "kerr",
-      "sam",
-      "signi"
-    ],
-    "buckets": {
-      "2026-12-22T17:00": [
-        "The New York Times"
       ]
     }
   },
@@ -9148,9 +4612,6 @@
       "troy"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Fox News"
-      ],
       "2026-12-23T05:00": [
         "Fox News"
       ]
@@ -9169,9 +4630,6 @@
       "smart"
     ],
     "buckets": {
-      "2026-12-22T17:00": [
-        "Deseret News"
-      ],
       "2026-12-22T22:00": [
         "Deseret News"
       ],
@@ -9511,6 +4969,9 @@
         "The New York Times"
       ],
       "2026-12-24T11:00": [
+        "The New York Times"
+      ],
+      "2026-12-24T18:00": [
         "The New York Times"
       ]
     }
@@ -11133,8 +6594,11 @@
       "check",
       "expec",
       "first",
+      "get",
+      "here",
       "janua",
       "payme",
+      "recip",
       "sched",
       "secur",
       "socia",
@@ -11147,6 +6611,9 @@
       ],
       "2026-12-22T23:00": [
         "Yahoo Finance"
+      ],
+      "2026-12-24T18:00": [
+        "LiveNOW from FOX"
       ]
     }
   },
@@ -12076,6 +7543,9 @@
       ],
       "2026-12-24T11:00": [
         "NBC News"
+      ],
+      "2026-12-24T18:00": [
+        "Gothamist"
       ]
     }
   },
@@ -13659,6 +9129,9 @@
       ],
       "2026-12-24T02:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -13692,6 +9165,9 @@
         "The New York Times"
       ],
       "2026-12-23T21:00": [
+        "The New York Times"
+      ],
+      "2026-12-24T18:00": [
         "The New York Times"
       ]
     }
@@ -14738,6 +10214,9 @@
       ],
       "2026-12-24T11:00": [
         "Yahoo Sports"
+      ],
+      "2026-12-24T18:00": [
+        "Yahoo Sports"
       ]
     }
   },
@@ -15648,6 +11127,9 @@
         "NBC News"
       ],
       "2026-12-24T11:00": [
+        "NBC News"
+      ],
+      "2026-12-24T18:00": [
         "NBC News"
       ]
     }
@@ -16899,6 +12381,9 @@
         "NPR"
       ],
       "2026-12-24T11:00": [
+        "NPR"
+      ],
+      "2026-12-24T18:00": [
         "NPR"
       ]
     }
@@ -18331,6 +13816,9 @@
       ],
       "2026-12-24T02:00": [
         "Transport Topics"
+      ],
+      "2026-12-24T18:00": [
+        "Transport Topics"
       ]
     }
   },
@@ -18747,6 +14235,9 @@
       ],
       "2026-12-24T11:00": [
         "The New York Times"
+      ],
+      "2026-12-24T18:00": [
+        "The New York Times"
       ]
     }
   },
@@ -18827,6 +14318,9 @@
       ],
       "2026-12-23T21:00": [
         "The Japan Times"
+      ],
+      "2026-12-24T18:00": [
+        "Japan Wire by Kyodo News"
       ]
     }
   },
@@ -18977,6 +14471,9 @@
         "CNBC"
       ],
       "2026-12-24T10:00": [
+        "CNBC"
+      ],
+      "2026-12-24T18:00": [
         "CNBC"
       ]
     }
@@ -20092,6 +15589,9 @@
       ],
       "2026-12-24T11:00": [
         "Reuters"
+      ],
+      "2026-12-24T18:00": [
+        "Reuters"
       ]
     }
   },
@@ -20567,6 +16067,9 @@
       ],
       "2026-12-24T11:00": [
         "Rolling Stone"
+      ],
+      "2026-12-24T18:00": [
+        "Rolling Stone"
       ]
     }
   },
@@ -20822,6 +16325,9 @@
         "A.V. Club"
       ],
       "2026-12-24T11:00": [
+        "A.V. Club"
+      ],
+      "2026-12-24T18:00": [
         "A.V. Club"
       ]
     }
@@ -21352,6 +16858,9 @@
         "Bloomberg.com"
       ],
       "2026-12-24T11:00": [
+        "Bloomberg.com"
+      ],
+      "2026-12-24T18:00": [
         "Bloomberg.com"
       ]
     }
@@ -21977,6 +17486,9 @@
         "Space"
       ],
       "2026-12-24T10:00": [
+        "Space"
+      ],
+      "2026-12-24T18:00": [
         "Space"
       ]
     }
@@ -22771,6 +18283,9 @@
       ],
       "2026-12-24T11:00": [
         "Vatican News"
+      ],
+      "2026-12-24T18:00": [
+        "Vatican News"
       ]
     }
   },
@@ -22856,6 +18371,9 @@
       ],
       "2026-12-24T11:00": [
         "WSJ"
+      ],
+      "2026-12-24T18:00": [
+        "WSJ"
       ]
     }
   },
@@ -22921,6 +18439,9 @@
         "Nature"
       ],
       "2026-12-24T11:00": [
+        "Nature"
+      ],
+      "2026-12-24T18:00": [
         "Nature"
       ]
     }
@@ -22990,6 +18511,9 @@
         "ScienceAlert"
       ],
       "2026-12-24T11:00": [
+        "ScienceAlert"
+      ],
+      "2026-12-24T18:00": [
         "ScienceAlert"
       ]
     }
@@ -23311,6 +18835,9 @@
       ],
       "2026-12-24T11:00": [
         "The Guardian"
+      ],
+      "2026-12-24T18:00": [
+        "The Guardian"
       ]
     }
   },
@@ -23342,6 +18869,9 @@
         "NPR"
       ],
       "2026-12-24T11:00": [
+        "NPR"
+      ],
+      "2026-12-24T18:00": [
         "NPR"
       ]
     }
@@ -23753,6 +19283,9 @@
       ],
       "2026-12-24T11:00": [
         "ProPublica"
+      ],
+      "2026-12-24T18:00": [
+        "ProPublica"
       ]
     }
   },
@@ -23829,6 +19362,9 @@
         "Politico"
       ],
       "2026-12-24T11:00": [
+        "Politico"
+      ],
+      "2026-12-24T18:00": [
         "Politico"
       ]
     }
@@ -23991,10 +19527,13 @@
     "signature": [
       "chris",
       "fatal",
+      "heade",
       "home",
       "kille",
+      "lot",
       "offic",
       "orego",
+      "parki",
       "polic",
       "shot",
       "trave",
@@ -24016,6 +19555,9 @@
       ],
       "2026-12-24T11:00": [
         "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "2026-12-24T18:00": [
+        "NBC News"
       ]
     }
   },
@@ -24047,6 +19589,9 @@
         "Santa Fe New Mexican"
       ],
       "2026-12-24T11:00": [
+        "Santa Fe New Mexican"
+      ],
+      "2026-12-24T18:00": [
         "Santa Fe New Mexican"
       ]
     }
@@ -24289,13 +19834,19 @@
   },
   {
     "signature": [
+      "000",
       "250",
       "500",
+      "above",
+      "ahead",
       "attem",
       "bounc",
+      "chris",
+      "close",
       "data",
       "diges",
       "dow",
+      "exten",
       "gain",
       "gains",
       "infla",
@@ -24315,6 +19866,9 @@
         "MarketWatch"
       ],
       "2026-12-23T21:00": [
+        "MarketWatch"
+      ],
+      "2026-12-24T18:00": [
         "MarketWatch"
       ]
     }
@@ -24611,6 +20165,9 @@
       ],
       "2026-12-24T11:00": [
         "Yahoo Finance"
+      ],
+      "2026-12-24T18:00": [
+        "Yahoo Finance"
       ]
     }
   },
@@ -24695,13 +20252,17 @@
   },
   {
     "signature": [
+      "buyer",
       "custo",
       "cyber",
       "deliv",
       "first",
       "indiv",
+      "less",
       "priva",
-      "tesla"
+      "steer",
+      "tesla",
+      "wheel"
     ],
     "buckets": {
       "2026-12-23T20:00": [
@@ -24721,6 +20282,9 @@
       ],
       "2026-12-24T11:00": [
         "TechCrunch"
+      ],
+      "2026-12-24T18:00": [
+        "The Verge"
       ]
     }
   },
@@ -24891,6 +20455,9 @@
       ],
       "2026-12-24T01:00": [
         "Fox News"
+      ],
+      "2026-12-24T18:00": [
+        "AOL.com"
       ]
     }
   },
@@ -25108,6 +20675,9 @@
       ],
       "2026-12-24T11:00": [
         "Variety"
+      ],
+      "2026-12-24T18:00": [
+        "Variety"
       ]
     }
   },
@@ -25233,6 +20803,9 @@
       ],
       "2026-12-23T21:00": [
         "InStyle"
+      ],
+      "2026-12-24T18:00": [
+        "InStyle"
       ]
     }
   },
@@ -25356,6 +20929,9 @@
         "AP News"
       ],
       "2026-12-24T11:00": [
+        "AP News"
+      ],
+      "2026-12-24T18:00": [
         "AP News"
       ]
     }
@@ -25675,6 +21251,9 @@
       ],
       "2026-12-24T10:00": [
         "Sports Illustrated"
+      ],
+      "2026-12-24T18:00": [
+        "Sports Illustrated"
       ]
     }
   },
@@ -25797,6 +21376,9 @@
         "NBC Sports"
       ],
       "2026-12-24T11:00": [
+        "NBC Sports"
+      ],
+      "2026-12-24T18:00": [
         "NBC Sports"
       ]
     }
@@ -26020,6 +21602,9 @@
       ],
       "2026-12-24T11:00": [
         "Texas A&M Athletics"
+      ],
+      "2026-12-24T18:00": [
+        "Texas A&M Athletics"
       ]
     }
   },
@@ -26105,6 +21690,9 @@
         "NBC Sports"
       ],
       "2026-12-24T11:00": [
+        "NBC Sports"
+      ],
+      "2026-12-24T18:00": [
         "NBC Sports"
       ]
     }
@@ -26207,11 +21795,16 @@
       "bucks",
       "cap",
       "circu",
+      "days",
       "fire",
       "horst",
       "jon",
       "nba",
-      "suspe"
+      "penal",
+      "salar",
+      "schem",
+      "suspe",
+      "team"
     ],
     "buckets": {
       "2026-12-23T20:00": [
@@ -26219,6 +21812,9 @@
       ],
       "2026-12-24T02:00": [
         "The New York Times"
+      ],
+      "2026-12-24T18:00": [
+        "NBC Sports"
       ]
     }
   },
@@ -26342,6 +21938,9 @@
         "Action Network"
       ],
       "2026-12-24T11:00": [
+        "Action Network"
+      ],
+      "2026-12-24T18:00": [
         "Action Network"
       ]
     }
@@ -26486,6 +22085,9 @@
         "USA Today"
       ],
       "2026-12-24T11:00": [
+        "USA Today"
+      ],
+      "2026-12-24T18:00": [
         "USA Today"
       ]
     }
@@ -26710,6 +22312,9 @@
     "buckets": {
       "2026-12-23T21:00": [
         "New York Post"
+      ],
+      "2026-12-24T18:00": [
+        "New York Post"
       ]
     }
   },
@@ -26874,6 +22479,9 @@
       ],
       "2026-12-24T11:00": [
         "PBS"
+      ],
+      "2026-12-24T18:00": [
+        "PBS"
       ]
     }
   },
@@ -26944,6 +22552,9 @@
         "Outside Magazine"
       ],
       "2026-12-24T11:00": [
+        "Outside Magazine"
+      ],
+      "2026-12-24T18:00": [
         "Outside Magazine"
       ]
     }
@@ -27368,6 +22979,9 @@
       ],
       "2026-12-24T11:00": [
         "Courthouse News"
+      ],
+      "2026-12-24T18:00": [
+        "Courthouse News"
       ]
     }
   },
@@ -27462,6 +23076,9 @@
         "The Washington Post"
       ],
       "2026-12-24T11:00": [
+        "The Washington Post"
+      ],
+      "2026-12-24T18:00": [
         "The Washington Post"
       ]
     }
@@ -27569,6 +23186,9 @@
         "Fox News"
       ],
       "2026-12-24T11:00": [
+        "Fox News"
+      ],
+      "2026-12-24T18:00": [
         "Fox News"
       ]
     }
@@ -27692,6 +23312,9 @@
     "buckets": {
       "2026-12-24T01:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -27778,6 +23401,9 @@
         "CBS News"
       ],
       "2026-12-24T11:00": [
+        "CBS News"
+      ],
+      "2026-12-24T18:00": [
         "CBS News"
       ]
     }
@@ -27890,6 +23516,9 @@
       ],
       "2026-12-24T11:00": [
         "Block Club Chicago"
+      ],
+      "2026-12-24T18:00": [
+        "Block Club Chicago"
       ]
     }
   },
@@ -27938,6 +23567,9 @@
         "NBC News"
       ],
       "2026-12-24T11:00": [
+        "NBC News"
+      ],
+      "2026-12-24T18:00": [
         "NBC News"
       ]
     }
@@ -28041,6 +23673,9 @@
       ],
       "2026-12-24T11:00": [
         "The Hill"
+      ],
+      "2026-12-24T18:00": [
+        "The Hill"
       ]
     }
   },
@@ -28070,6 +23705,9 @@
       ],
       "2026-12-24T11:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -28097,6 +23735,9 @@
         "The Seattle Times"
       ],
       "2026-12-24T11:00": [
+        "The Seattle Times"
+      ],
+      "2026-12-24T18:00": [
         "The Seattle Times"
       ]
     }
@@ -28195,6 +23836,9 @@
       ],
       "2026-12-24T11:00": [
         "ABC10"
+      ],
+      "2026-12-24T18:00": [
+        "ABC10"
       ]
     }
   },
@@ -28219,6 +23863,9 @@
         "The Hill"
       ],
       "2026-12-24T11:00": [
+        "The Hill"
+      ],
+      "2026-12-24T18:00": [
         "The Hill"
       ]
     }
@@ -28283,6 +23930,9 @@
       ],
       "2026-12-24T11:00": [
         "OregonLive.com"
+      ],
+      "2026-12-24T18:00": [
+        "OregonLive.com"
       ]
     }
   },
@@ -28311,6 +23961,9 @@
         "KTVZ"
       ],
       "2026-12-24T11:00": [
+        "KTVZ"
+      ],
+      "2026-12-24T18:00": [
         "KTVZ"
       ]
     }
@@ -28386,6 +24039,9 @@
         "NBC News"
       ],
       "2026-12-24T11:00": [
+        "NBC News"
+      ],
+      "2026-12-24T18:00": [
         "NBC News"
       ]
     }
@@ -28530,6 +24186,9 @@
       ],
       "2026-12-24T10:00": [
         "Reuters"
+      ],
+      "2026-12-24T18:00": [
+        "Reuters"
       ]
     }
   },
@@ -28561,6 +24220,9 @@
         "Yahoo Finance"
       ],
       "2026-12-24T11:00": [
+        "Yahoo Finance"
+      ],
+      "2026-12-24T18:00": [
         "Yahoo Finance"
       ]
     }
@@ -28653,6 +24315,9 @@
       ],
       "2026-12-24T11:00": [
         "NPR"
+      ],
+      "2026-12-24T18:00": [
+        "NPR"
       ]
     }
   },
@@ -28677,6 +24342,9 @@
         "The Guardian"
       ],
       "2026-12-24T11:00": [
+        "The Guardian"
+      ],
+      "2026-12-24T18:00": [
         "The Guardian"
       ]
     }
@@ -28732,6 +24400,9 @@
       ],
       "2026-12-24T11:00": [
         "Fox Business"
+      ],
+      "2026-12-24T18:00": [
+        "Fox Business"
       ]
     }
   },
@@ -28752,6 +24423,9 @@
         "Reuters"
       ],
       "2026-12-24T02:00": [
+        "Reuters"
+      ],
+      "2026-12-24T18:00": [
         "Reuters"
       ]
     }
@@ -28800,6 +24474,9 @@
         "PIX11"
       ],
       "2026-12-24T11:00": [
+        "PIX11"
+      ],
+      "2026-12-24T18:00": [
         "PIX11"
       ]
     }
@@ -29057,6 +24734,9 @@
       ],
       "2026-12-24T02:00": [
         "What's on Netflix"
+      ],
+      "2026-12-24T18:00": [
+        "What's on Netflix"
       ]
     }
   },
@@ -29083,6 +24763,9 @@
         "Vulture"
       ],
       "2026-12-24T11:00": [
+        "Vulture"
+      ],
+      "2026-12-24T18:00": [
         "Vulture"
       ]
     }
@@ -29123,6 +24806,9 @@
         "The New York Times"
       ],
       "2026-12-24T11:00": [
+        "The New York Times"
+      ],
+      "2026-12-24T18:00": [
         "The New York Times"
       ]
     }
@@ -29218,6 +24904,9 @@
       ],
       "2026-12-24T11:00": [
         "Newsday"
+      ],
+      "2026-12-24T18:00": [
+        "Newsday"
       ]
     }
   },
@@ -29268,19 +24957,24 @@
       ],
       "2026-12-24T11:00": [
         "The New York Times"
+      ],
+      "2026-12-24T18:00": [
+        "The New York Times"
       ]
     }
   },
   {
     "signature": [
       "aveng",
+      "confi",
       "holla",
       "man",
       "retur",
       "secre",
       "spide",
       "tom",
-      "wars"
+      "wars",
+      "wheth"
     ],
     "buckets": {
       "2026-12-24T01:00": [
@@ -29294,6 +24988,9 @@
       ],
       "2026-12-24T11:00": [
         "Collider"
+      ],
+      "2026-12-24T18:00": [
+        "Forbes"
       ]
     }
   },
@@ -29371,6 +25068,9 @@
     ],
     "buckets": {
       "2026-12-24T01:00": [
+        "New York Post"
+      ],
+      "2026-12-24T18:00": [
         "New York Post"
       ]
     }
@@ -29483,6 +25183,7 @@
   {
     "signature": [
       "adams",
+      "athle",
       "chris",
       "davan",
       "rams",
@@ -29500,6 +25201,9 @@
       ],
       "2026-12-24T10:00": [
         "ESPN"
+      ],
+      "2026-12-24T18:00": [
+        "The New York Times"
       ]
     }
   },
@@ -29528,6 +25232,9 @@
         "PhillyVoice"
       ],
       "2026-12-24T11:00": [
+        "PhillyVoice"
+      ],
+      "2026-12-24T18:00": [
         "PhillyVoice"
       ]
     }
@@ -29580,6 +25287,9 @@
       ],
       "2026-12-24T11:00": [
         "Daily Faceoff"
+      ],
+      "2026-12-24T18:00": [
+        "Daily Faceoff"
       ]
     }
   },
@@ -29606,6 +25316,9 @@
       ],
       "2026-12-24T11:00": [
         "NBC Sports"
+      ],
+      "2026-12-24T18:00": [
+        "NBC Sports"
       ]
     }
   },
@@ -29630,6 +25343,9 @@
         "Pro Hockey Rumors"
       ],
       "2026-12-24T11:00": [
+        "Pro Hockey Rumors"
+      ],
+      "2026-12-24T18:00": [
         "Pro Hockey Rumors"
       ]
     }
@@ -29731,6 +25447,9 @@
         "Golfmagic"
       ],
       "2026-12-24T11:00": [
+        "Golfmagic"
+      ],
+      "2026-12-24T18:00": [
         "Golfmagic"
       ]
     }
@@ -29839,6 +25558,9 @@
       ],
       "2026-12-24T11:00": [
         "Al Jazeera"
+      ],
+      "2026-12-24T18:00": [
+        "Al Jazeera"
       ]
     }
   },
@@ -29857,6 +25579,9 @@
         "Behind the Steel Curtain"
       ],
       "2026-12-24T02:00": [
+        "Behind the Steel Curtain"
+      ],
+      "2026-12-24T18:00": [
         "Behind the Steel Curtain"
       ]
     }
@@ -30024,6 +25749,9 @@
       ],
       "2026-12-24T11:00": [
         "ESPN"
+      ],
+      "2026-12-24T18:00": [
+        "ESPN"
       ]
     }
   },
@@ -30138,6 +25866,9 @@
       ],
       "2026-12-24T11:00": [
         "The Kyiv Independent"
+      ],
+      "2026-12-24T18:00": [
+        "The Kyiv Independent"
       ]
     }
   },
@@ -30219,6 +25950,9 @@
     ],
     "buckets": {
       "2026-12-24T02:00": [
+        "Reuters"
+      ],
+      "2026-12-24T18:00": [
         "Reuters"
       ]
     }
@@ -30335,6 +26069,9 @@
       ],
       "2026-12-24T11:00": [
         "NBC News"
+      ],
+      "2026-12-24T18:00": [
+        "NBC News"
       ]
     }
   },
@@ -30441,6 +26178,9 @@
         "Fox Business"
       ],
       "2026-12-24T11:00": [
+        "Fox Business"
+      ],
+      "2026-12-24T18:00": [
         "Fox Business"
       ]
     }
@@ -30595,6 +26335,9 @@
     "buckets": {
       "2026-12-24T02:00": [
         "The Cut"
+      ],
+      "2026-12-24T18:00": [
+        "The Cut"
       ]
     }
   },
@@ -30663,6 +26406,9 @@
       ],
       "2026-12-24T11:00": [
         "A.V. Club"
+      ],
+      "2026-12-24T18:00": [
+        "A.V. Club"
       ]
     }
   },
@@ -30688,6 +26434,9 @@
         "InStyle"
       ],
       "2026-12-24T11:00": [
+        "InStyle"
+      ],
+      "2026-12-24T18:00": [
         "InStyle"
       ]
     }
@@ -30887,6 +26636,9 @@
       ],
       "2026-12-24T11:00": [
         "On3"
+      ],
+      "2026-12-24T18:00": [
+        "On3"
       ]
     }
   },
@@ -30929,6 +26681,9 @@
         "Yahoo Sports"
       ],
       "2026-12-24T11:00": [
+        "Yahoo Sports"
+      ],
+      "2026-12-24T18:00": [
         "Yahoo Sports"
       ]
     }
@@ -31155,6 +26910,9 @@
       ],
       "2026-12-24T11:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -31193,6 +26951,9 @@
       ],
       "2026-12-24T11:00": [
         "DW.com"
+      ],
+      "2026-12-24T18:00": [
+        "DW.com"
       ]
     }
   },
@@ -31214,6 +26975,9 @@
       ],
       "2026-12-24T11:00": [
         "Al Jazeera"
+      ],
+      "2026-12-24T18:00": [
+        "Al Jazeera"
       ]
     }
   },
@@ -31231,6 +26995,9 @@
         "Reuters"
       ],
       "2026-12-24T11:00": [
+        "Reuters"
+      ],
+      "2026-12-24T18:00": [
         "Reuters"
       ]
     }
@@ -31252,6 +27019,9 @@
         "AP News"
       ],
       "2026-12-24T11:00": [
+        "AP News"
+      ],
+      "2026-12-24T18:00": [
         "AP News"
       ]
     }
@@ -31297,6 +27067,9 @@
         "AP News"
       ],
       "2026-12-24T11:00": [
+        "AP News"
+      ],
+      "2026-12-24T18:00": [
         "AP News"
       ]
     }
@@ -31506,6 +27279,9 @@
       ],
       "2026-12-24T11:00": [
         "The Des Moines Register"
+      ],
+      "2026-12-24T18:00": [
+        "The Des Moines Register"
       ]
     }
   },
@@ -31575,6 +27351,9 @@
       ],
       "2026-12-24T11:00": [
         "The New York Times"
+      ],
+      "2026-12-24T18:00": [
+        "The New York Times"
       ]
     }
   },
@@ -31600,6 +27379,9 @@
       ],
       "2026-12-24T11:00": [
         "News4JAX"
+      ],
+      "2026-12-24T18:00": [
+        "News4JAX"
       ]
     }
   },
@@ -31622,6 +27404,9 @@
       ],
       "2026-12-24T11:00": [
         "ABC7 Bay Area"
+      ],
+      "2026-12-24T18:00": [
+        "ABC7 Bay Area"
       ]
     }
   },
@@ -31643,6 +27428,9 @@
         "The New York Times"
       ],
       "2026-12-24T11:00": [
+        "The New York Times"
+      ],
+      "2026-12-24T18:00": [
         "The New York Times"
       ]
     }
@@ -31682,6 +27470,9 @@
     ],
     "buckets": {
       "2026-12-24T10:00": [
+        "WKBW"
+      ],
+      "2026-12-24T18:00": [
         "WKBW"
       ]
     }
@@ -31725,6 +27516,9 @@
         "SFGATE"
       ],
       "2026-12-24T11:00": [
+        "SFGATE"
+      ],
+      "2026-12-24T18:00": [
         "SFGATE"
       ]
     }
@@ -31853,6 +27647,9 @@
       ],
       "2026-12-24T11:00": [
         "The Independent"
+      ],
+      "2026-12-24T18:00": [
+        "The Independent"
       ]
     }
   },
@@ -31862,12 +27659,15 @@
       "fully",
       "not",
       "offic",
+      "oklah",
       "old",
       "recor",
       "shock",
       "show",
       "taser",
       "train",
+      "used",
+      "wasn'",
       "woman",
       "year"
     ],
@@ -31877,6 +27677,9 @@
       ],
       "2026-12-24T11:00": [
         "CNN"
+      ],
+      "2026-12-24T18:00": [
+        "CBS News"
       ]
     }
   },
@@ -32065,6 +27868,9 @@
       ],
       "2026-12-24T11:00": [
         "Reuters"
+      ],
+      "2026-12-24T18:00": [
+        "CNBC"
       ]
     }
   },
@@ -32142,6 +27948,9 @@
       ],
       "2026-12-24T11:00": [
         "CNBC"
+      ],
+      "2026-12-24T18:00": [
+        "CNBC"
       ]
     }
   },
@@ -32162,6 +27971,9 @@
         "Al Jazeera"
       ],
       "2026-12-24T11:00": [
+        "Al Jazeera"
+      ],
+      "2026-12-24T18:00": [
         "Al Jazeera"
       ]
     }
@@ -32274,6 +28086,9 @@
         "PBS"
       ],
       "2026-12-24T11:00": [
+        "PBS"
+      ],
+      "2026-12-24T18:00": [
         "PBS"
       ]
     }
@@ -32475,6 +28290,9 @@
       ],
       "2026-12-24T11:00": [
         "E! News"
+      ],
+      "2026-12-24T18:00": [
+        "E! News"
       ]
     }
   },
@@ -32535,6 +28353,9 @@
         "ESPN"
       ],
       "2026-12-24T11:00": [
+        "ESPN"
+      ],
+      "2026-12-24T18:00": [
         "ESPN"
       ]
     }
@@ -32599,6 +28420,9 @@
       ],
       "2026-12-24T11:00": [
         "F4W/WON"
+      ],
+      "2026-12-24T18:00": [
+        "F4W/WON"
       ]
     }
   },
@@ -32640,6 +28464,9 @@
       ],
       "2026-12-24T11:00": [
         "WSJ"
+      ],
+      "2026-12-24T18:00": [
+        "WSJ"
       ]
     }
   },
@@ -32660,6 +28487,9 @@
         "AP News"
       ],
       "2026-12-24T11:00": [
+        "AP News"
+      ],
+      "2026-12-24T18:00": [
         "AP News"
       ]
     }
@@ -32708,6 +28538,9 @@
       ],
       "2026-12-24T11:00": [
         "Deadline"
+      ],
+      "2026-12-24T18:00": [
+        "Deadline"
       ]
     }
   },
@@ -32751,6 +28584,9 @@
         "The Hollywood Reporter"
       ],
       "2026-12-24T11:00": [
+        "The Hollywood Reporter"
+      ],
+      "2026-12-24T18:00": [
         "The Hollywood Reporter"
       ]
     }
@@ -32813,6 +28649,9 @@
         "Boxoffice Pro"
       ],
       "2026-12-24T11:00": [
+        "Boxoffice Pro"
+      ],
+      "2026-12-24T18:00": [
         "Boxoffice Pro"
       ]
     }
@@ -32911,6 +28750,9 @@
       ],
       "2026-12-24T11:00": [
         "Variety"
+      ],
+      "2026-12-24T18:00": [
+        "Variety"
       ]
     }
   },
@@ -32949,6 +28791,9 @@
         "The Hollywood Reporter"
       ],
       "2026-12-24T11:00": [
+        "The Hollywood Reporter"
+      ],
+      "2026-12-24T18:00": [
         "The Hollywood Reporter"
       ]
     }
@@ -33075,6 +28920,9 @@
       ],
       "2026-12-24T11:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -33120,6 +28968,9 @@
         "Action Network"
       ],
       "2026-12-24T11:00": [
+        "Action Network"
+      ],
+      "2026-12-24T18:00": [
         "Action Network"
       ]
     }
@@ -33177,6 +29028,9 @@
       ],
       "2026-12-24T11:00": [
         "NBC Sports"
+      ],
+      "2026-12-24T18:00": [
+        "NBC Sports"
       ]
     }
   },
@@ -33202,6 +29056,9 @@
       ],
       "2026-12-24T11:00": [
         "ESPN"
+      ],
+      "2026-12-24T18:00": [
+        "ESPN"
       ]
     }
   },
@@ -33223,6 +29080,9 @@
         "ESPN"
       ],
       "2026-12-24T11:00": [
+        "ESPN"
+      ],
+      "2026-12-24T18:00": [
         "ESPN"
       ]
     }
@@ -33347,6 +29207,9 @@
       ],
       "2026-12-24T11:00": [
         "Pride Of Detroit"
+      ],
+      "2026-12-24T18:00": [
+        "Pride Of Detroit"
       ]
     }
   },
@@ -33449,6 +29312,9 @@
         "TribLIVE.com"
       ],
       "2026-12-24T11:00": [
+        "TribLIVE.com"
+      ],
+      "2026-12-24T18:00": [
         "TribLIVE.com"
       ]
     }
@@ -33587,6 +29453,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "The Intercept"
+      ],
+      "2026-12-24T18:00": [
+        "The Intercept"
       ]
     }
   },
@@ -33640,6 +29509,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -33656,6 +29528,9 @@
     ],
     "buckets": {
       "2026-12-24T11:00": [
+        "KHON2"
+      ],
+      "2026-12-24T18:00": [
         "KHON2"
       ]
     }
@@ -33714,6 +29589,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "Fox News"
+      ],
+      "2026-12-24T18:00": [
+        "Fox News"
       ]
     }
   },
@@ -33748,6 +29626,9 @@
     ],
     "buckets": {
       "2026-12-24T11:00": [
+        "The Weather Channel"
+      ],
+      "2026-12-24T18:00": [
         "The Weather Channel"
       ]
     }
@@ -33920,6 +29801,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "The Independent"
+      ],
+      "2026-12-24T18:00": [
+        "The Independent"
       ]
     }
   },
@@ -33956,6 +29840,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "WCVB"
+      ],
+      "2026-12-24T18:00": [
+        "WCVB"
       ]
     }
   },
@@ -33978,6 +29865,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "Entertainment Weekly"
+      ],
+      "2026-12-24T18:00": [
+        "Entertainment Weekly"
       ]
     }
   },
@@ -33999,6 +29889,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "ABC7 Chicago"
+      ],
+      "2026-12-24T18:00": [
+        "ABC7 Chicago"
       ]
     }
   },
@@ -34014,6 +29907,9 @@
     ],
     "buckets": {
       "2026-12-24T11:00": [
+        "Space"
+      ],
+      "2026-12-24T18:00": [
         "Space"
       ]
     }
@@ -34130,6 +30026,9 @@
     "buckets": {
       "2026-12-24T11:00": [
         "AP News"
+      ],
+      "2026-12-24T18:00": [
+        "AP News"
       ]
     }
   },
@@ -34167,6 +30066,3112 @@
     "buckets": {
       "2026-12-24T11:00": [
         "Yahoo Sports"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "accus",
+      "broke",
+      "cease",
+      "chris",
+      "each",
+      "other",
+      "russi",
+      "ukrai",
+      "viola"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "CBS News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'in",
+      "'step",
+      "calls",
+      "cease",
+      "chris",
+      "effec",
+      "forwa",
+      "now",
+      "peace",
+      "russi",
+      "towar",
+      "trump",
+      "ukrai"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "check",
+      "eisen",
+      "gives",
+      "hamas",
+      "him",
+      "holdi",
+      "iran",
+      "leave",
+      "patte",
+      "reins",
+      "syria",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Times of Israel"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bomb",
+      "cerem",
+      "funer",
+      "kills",
+      "least",
+      "north",
+      "pakis",
+      "peopl"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Al Jazeera"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "afgha",
+      "denie",
+      "facil",
+      "intel",
+      "pakis",
+      "struc"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "afric",
+      "injur",
+      "kills",
+      "light",
+      "socce",
+      "south",
+      "strik",
+      "tourn"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "caret",
+      "cathe",
+      "gener",
+      "guyan",
+      "polla",
+      "secre",
+      "sworn"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "France 24"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'urge",
+      "000",
+      "340",
+      "assis",
+      "haiti",
+      "need",
+      "peopl",
+      "warns"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "France 24"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "beiru",
+      "block",
+      "chris",
+      "hezbo",
+      "roads",
+      "suppo",
+      "torch",
+      "tree"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NBC News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bethl",
+      "celeb",
+      "chris",
+      "hopes",
+      "post",
+      "turna",
+      "war"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AFP.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chile",
+      "conta",
+      "coppe",
+      "crisi",
+      "down",
+      "envir",
+      "major",
+      "mine",
+      "shuts"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Al Jazeera"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "alert",
+      "brazi",
+      "heat",
+      "highe",
+      "issue",
+      "level",
+      "rio",
+      "soar",
+      "tempe"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Reuters"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "catch",
+      "fire",
+      "four",
+      "hit",
+      "hormu",
+      "iran",
+      "mines",
+      "oil",
+      "strai",
+      "tanke"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Euronews.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "anti",
+      "arres",
+      "clees",
+      "convi",
+      "dares",
+      "him",
+      "islam",
+      "john",
+      "offic",
+      "polic",
+      "post"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "call",
+      "keep",
+      "king'",
+      "malay",
+      "minis",
+      "offic",
+      "rejec",
+      "umno"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "condi",
+      "death",
+      "dire",
+      "gaza",
+      "gover",
+      "israe",
+      "rise",
+      "under",
+      "warns",
+      "winte"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NBC News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bus",
+      "drive",
+      "india",
+      "injur",
+      "kill",
+      "peopl",
+      "polic",
+      "rams",
+      "singa",
+      "vehic"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "New York Post"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "arist",
+      "giant",
+      "may",
+      "mosai",
+      "schoo",
+      "taugh",
+      "unear",
+      "where"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The New York Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bridg",
+      "defen",
+      "drone",
+      "foota",
+      "intel",
+      "khers",
+      "opera",
+      "regio",
+      "relea",
+      "road",
+      "south",
+      "strik",
+      "video"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Ukranews"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "broad",
+      "cold",
+      "onlin",
+      "remai",
+      "secre",
+      "secur",
+      "these",
+      "threa",
+      "uncra",
+      "war"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NPR"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "activ",
+      "court",
+      "defam",
+      "each",
+      "monar",
+      "sente",
+      "thai",
+      "years"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "airsp",
+      "down",
+      "finla",
+      "flyin",
+      "objec",
+      "probe",
+      "shoot",
+      "suspe",
+      "viola"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Al Jazeera"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "anti",
+      "charl",
+      "comme",
+      "ident",
+      "inves",
+      "king",
+      "under"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NewsNation"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "count",
+      "drone",
+      "handb",
+      "here",
+      "highl",
+      "just",
+      "milit",
+      "relea"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Military Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "banne",
+      "count",
+      "every",
+      "home",
+      "items",
+      "leave",
+      "other"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "USA Today"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "arabi",
+      "attac",
+      "beiru",
+      "chris",
+      "gaza",
+      "hit",
+      "midea",
+      "news",
+      "other",
+      "repla",
+      "saudi",
+      "tree"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "besid",
+      "borde",
+      "east",
+      "jerus",
+      "offic",
+      "pales",
+      "polic",
+      "pose",
+      "smili",
+      "uncon",
+      "woman"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Jerusalem Post"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "air",
+      "defen",
+      "force",
+      "oblas",
+      "post",
+      "russi",
+      "showi",
+      "strik",
+      "ukrai",
+      "units",
+      "video",
+      "zapor"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Українська правда"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "attem",
+      "befor",
+      "cease",
+      "dozen",
+      "offen",
+      "russi",
+      "storm",
+      "tanks",
+      "zapor"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Мілітарний"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "descr",
+      "deten",
+      "fall",
+      "fashe",
+      "forme",
+      "priso",
+      "rsf",
+      "starv",
+      "tortu"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "addit",
+      "air",
+      "eurof",
+      "force",
+      "painf",
+      "poten",
+      "tranc",
+      "ukrai",
+      "would"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "TWZ"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "argen",
+      "falkl",
+      "help",
+      "islan",
+      "javie",
+      "milei",
+      "take",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Newsweek"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "800",
+      "benea",
+      "bibli",
+      "disco",
+      "kings",
+      "lot",
+      "massi",
+      "old",
+      "parki",
+      "time",
+      "uncov",
+      "year"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "babie",
+      "floor",
+      "horro",
+      "paris",
+      "third",
+      "throw"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Newser"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "battl",
+      "expos",
+      "fairy",
+      "humil",
+      "map",
+      "putin",
+      "tale"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Daily Beast"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "frien",
+      "immed",
+      "plea",
+      "putin",
+      "snubs",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Daily Beast"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "arms",
+      "dries",
+      "korea",
+      "north",
+      "pipel",
+      "russi",
+      "shift",
+      "ukrai",
+      "war"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bloomberg.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "delay",
+      "eve",
+      "face",
+      "fligh",
+      "flood",
+      "frigh",
+      "outsi",
+      "roads",
+      "trave",
+      "weath"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chall",
+      "dismi",
+      "judge",
+      "libra",
+      "miami",
+      "plann",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Hill"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "aides",
+      "back",
+      "block",
+      "cross",
+      "deal",
+      "democ",
+      "gop",
+      "predi",
+      "red",
+      "repub",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Hill"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2028",
+      "all",
+      "ameri",
+      "place",
+      "poll",
+      "run",
+      "shoul"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Politico"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "advis",
+      "cauti",
+      "cuba",
+      "milit",
+      "strik",
+      "top",
+      "trump",
+      "urge",
+      "weigh"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WSJ"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "engin",
+      "fugit",
+      "mysti",
+      "path",
+      "pilot",
+      "promi",
+      "russi"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The New York Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'if",
+      "appro",
+      "bill",
+      "farm",
+      "heard",
+      "it'",
+      "own",
+      "proba",
+      "shock",
+      "size",
+      "trill",
+      "trump",
+      "would"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fortune"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "agree",
+      "china",
+      "chip",
+      "despi",
+      "exten",
+      "month",
+      "six",
+      "tensi",
+      "trade",
+      "truce"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Reuters"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "child",
+      "famil",
+      "horro",
+      "house",
+      "nearl",
+      "ohio",
+      "saw",
+      "times",
+      "welfa",
+      "worke"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NewsNation"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "catho",
+      "churc",
+      "hospi",
+      "movin",
+      "regul",
+      "top",
+      "unive"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Politico"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "condi",
+      "dange",
+      "eve",
+      "michi",
+      "possi",
+      "snow",
+      "squal",
+      "trave",
+      "weath"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "MLive.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "appar",
+      "clanc",
+      "cuffs",
+      "died",
+      "lawye",
+      "neede",
+      "still",
+      "twice"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Newser"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "democ",
+      "diver",
+      "incom",
+      "jains",
+      "more",
+      "musli",
+      "polit",
+      "raise",
+      "relig",
+      "sikhs"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "attac",
+      "bleac",
+      "blind",
+      "netfl",
+      "nyc",
+      "pregn",
+      "star",
+      "terri"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NewsNation"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "all",
+      "bosto",
+      "break",
+      "chris",
+      "could",
+      "eve",
+      "forec",
+      "here'",
+      "lates",
+      "rain",
+      "recor",
+      "storm",
+      "time",
+      "weath",
+      "winte"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "CBS News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "accus",
+      "colum",
+      "deman",
+      "journ",
+      "libel",
+      "opini",
+      "retra",
+      "sayed",
+      "stree",
+      "wall"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Hill"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "arres",
+      "crash",
+      "dui",
+      "going",
+      "got",
+      "lot",
+      "road",
+      "santa",
+      "sleig",
+      "slurs",
+      "snowy"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "New York Post"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ballr",
+      "close",
+      "expos",
+      "guard",
+      "house",
+      "proje",
+      "secre",
+      "trump",
+      "white"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The New York Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "congr",
+      "fall",
+      "rise",
+      "state"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Politico"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "battl",
+      "citie",
+      "dems",
+      "hand",
+      "histo",
+      "house",
+      "impea",
+      "lawye",
+      "sanct",
+      "show",
+      "tap",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "abusi",
+      "again",
+      "amish",
+      "bisho",
+      "charg",
+      "drop",
+      "husba",
+      "order",
+      "press",
+      "prote",
+      "woman"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ahead",
+      "chica",
+      "chris",
+      "drop",
+      "forec",
+      "gives",
+      "holid",
+      "mild",
+      "repri",
+      "rush",
+      "tempe",
+      "trave",
+      "weath"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ABC7 Chicago"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "commu",
+      "east",
+      "helps",
+      "struc",
+      "texas",
+      "torna",
+      "town"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Texas Tribune"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "addre",
+      "coast",
+      "death",
+      "guest",
+      "hulk",
+      "incre",
+      "orlan",
+      "rode",
+      "unive"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WESH"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "betwe",
+      "diplo",
+      "ends",
+      "guter",
+      "limit",
+      "power",
+      "tenur"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Euronews.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "alder",
+      "build",
+      "downt",
+      "holds",
+      "madis",
+      "mpd",
+      "occup"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WMTV 15 NEWS"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "brook",
+      "clubg",
+      "creek",
+      "dead",
+      "found",
+      "fourt"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The New York Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bizar",
+      "calif",
+      "claim",
+      "gavin",
+      "high",
+      "laid",
+      "miles",
+      "newso",
+      "proje",
+      "rail",
+      "speed",
+      "tens",
+      "track",
+      "troub"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "New York Post"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "airpo",
+      "assas",
+      "bizar",
+      "ceo",
+      "forme",
+      "luigi",
+      "made",
+      "mangi",
+      "nypd",
+      "offic",
+      "priva",
+      "revea",
+      "stop"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "100",
+      "again",
+      "famil",
+      "files",
+      "lawsu",
+      "milli",
+      "mothe",
+      "rail",
+      "shoot",
+      "silve",
+      "survi",
+      "young"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Oregon Public Broadcasting - OPB"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bill",
+      "contr",
+      "despi",
+      "expor",
+      "reser",
+      "sign",
+      "sweep",
+      "trump"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NBC News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "altma",
+      "feder",
+      "opena",
+      "overs",
+      "point",
+      "reach",
+      "stron",
+      "turni",
+      "urges",
+      "warns"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "AP News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "ends",
+      "eve",
+      "gains",
+      "highe",
+      "megac",
+      "optim",
+      "stree",
+      "trade",
+      "wall"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Reuters"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "china",
+      "earth",
+      "eases",
+      "exten",
+      "globa",
+      "rare",
+      "sink",
+      "stock",
+      "suppl",
+      "trade",
+      "truce",
+      "worri"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo Finance"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "compa",
+      "crypt",
+      "ditch",
+      "famil",
+      "offic",
+      "repor",
+      "stake",
+      "trump",
+      "uae"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Hill"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "120",
+      "becau",
+      "compa",
+      "cyber",
+      "old",
+      "soari",
+      "surge",
+      "year"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Business Insider"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "below",
+      "diese",
+      "falls",
+      "first",
+      "gallo",
+      "month",
+      "time"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NPR"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "250",
+      "billi",
+      "chip",
+      "dec",
+      "marke",
+      "nvidi",
+      "order",
+      "repor",
+      "rises",
+      "space",
+      "stock",
+      "today"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Motley Fool"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "disru",
+      "fligh",
+      "holid",
+      "north",
+      "nyc",
+      "snarl",
+      "storm",
+      "trave"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bloomberg.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "berks",
+      "billi",
+      "buffe",
+      "burry",
+      "byd",
+      "estim",
+      "made",
+      "micha",
+      "now",
+      "owns",
+      "stock",
+      "too",
+      "warre"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fortune"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "agent",
+      "anthr",
+      "can",
+      "keep",
+      "lies",
+      "study"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Morning Brew"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ant",
+      "anthr",
+      "forec",
+      "rebou",
+      "rough",
+      "share",
+      "start",
+      "stock",
+      "week"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "TipRanks"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ban",
+      "china",
+      "earth",
+      "expor",
+      "mater",
+      "rare",
+      "stock",
+      "surge",
+      "usa",
+      "weigh"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Barron's"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "500",
+      "gain",
+      "marke",
+      "recov",
+      "secon",
+      "set",
+      "weekl",
+      "wrap"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bloomberg.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "423k",
+      "hirin",
+      "opena",
+      "payin",
+      "peopl",
+      "physi",
+      "store",
+      "them",
+      "work"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Business Insider"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "alto'",
+      "arora",
+      "cap",
+      "cash",
+      "engin",
+      "israe",
+      "marke",
+      "nikes",
+      "palo",
+      "secur",
+      "turni"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "CTech"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bankr",
+      "blami",
+      "chain",
+      "files",
+      "flori",
+      "high",
+      "inter",
+      "lende",
+      "pizza"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox Business"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "eve",
+      "mostl",
+      "outag",
+      "power",
+      "rdu",
+      "resol",
+      "smoot",
+      "trave"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WRAL"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "maryl",
+      "pjm",
+      "power",
+      "short",
+      "state",
+      "warns"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WBAL-TV"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "cente",
+      "chang",
+      "data",
+      "drama",
+      "launc",
+      "milli",
+      "night",
+      "sky",
+      "space"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NPR"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2022",
+      "best",
+      "dolla",
+      "eyes",
+      "rises",
+      "since",
+      "trade",
+      "truce",
+      "year",
+      "yuan"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Reuters"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "200",
+      "ameri",
+      "best",
+      "calor",
+      "cherr",
+      "cones",
+      "cream",
+      "ice",
+      "named",
+      "serve",
+      "soft",
+      "sunda",
+      "toppe"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "accid",
+      "airpl",
+      "delta",
+      "down",
+      "flush",
+      "passe",
+      "ring",
+      "toile",
+      "weddi"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "New York Post"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "empir",
+      "famil",
+      "hit",
+      "multi",
+      "stagg",
+      "trump",
+      "wipeo"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo Finance UK"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2026",
+      "700",
+      "fall",
+      "free",
+      "makin",
+      "marke",
+      "moder",
+      "moons",
+      "nvidi",
+      "ride",
+      "stock",
+      "trill",
+      "wilde",
+      "years"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo Finance"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bradl",
+      "ceo",
+      "erian",
+      "huang",
+      "jense",
+      "moham",
+      "nvidi",
+      "shoul",
+      "stop",
+      "talki",
+      "tusk",
+      "wants"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo Finance"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "again",
+      "brand",
+      "buy",
+      "car",
+      "owner",
+      "see",
+      "tesla",
+      "top",
+      "tops",
+      "would"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "USA Today"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2027",
+      "becom",
+      "buy",
+      "here'",
+      "nvidi",
+      "price",
+      "screa",
+      "stock",
+      "which"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Motley Fool"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "billi",
+      "hynix",
+      "inves",
+      "semic"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "CNBC"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "000",
+      "calls",
+      "cloud",
+      "cyber",
+      "decem",
+      "hacki",
+      "jump",
+      "off",
+      "repor",
+      "respo",
+      "takes"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "TechCrunch"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "700",
+      "billi",
+      "divor",
+      "gets",
+      "korea",
+      "lates",
+      "milli",
+      "tech",
+      "tycoo",
+      "wife"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WSJ"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "amoun",
+      "coffe",
+      "crypt",
+      "favor",
+      "funne",
+      "massi",
+      "money",
+      "need",
+      "peopl",
+      "polit",
+      "presi",
+      "strai",
+      "trump",
+      "used",
+      "ventu"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Futurism"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "appro",
+      "bleac",
+      "cance",
+      "fda",
+      "injec",
+      "patie",
+      "profo",
+      "study",
+      "uneth"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Syracuse.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "489",
+      "costc",
+      "disco",
+      "far",
+      "it's",
+      "list",
+      "lower",
+      "milli",
+      "price",
+      "produ",
+      "refun",
+      "see",
+      "tarif"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Business Insider"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ahead",
+      "gende",
+      "harry",
+      "liber",
+      "media",
+      "potte",
+      "relea",
+      "rowli",
+      "serie",
+      "thras",
+      "views"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "aveng",
+      "dooms",
+      "fans",
+      "joe",
+      "kids",
+      "marve",
+      "movie",
+      "not",
+      "russo",
+      "takin",
+      "well"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "IMDb"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chad",
+      "daugh",
+      "death",
+      "fiona",
+      "heart",
+      "lowe",
+      "messa",
+      "old",
+      "pens",
+      "suici",
+      "teen",
+      "year"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Page Six"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'xo",
+      "2026",
+      "cance",
+      "kitty",
+      "more",
+      "quiet",
+      "show",
+      "strea"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Deadline"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "band",
+      "dies",
+      "found",
+      "here",
+      "legen",
+      "light",
+      "membe",
+      "not",
+      "popul",
+      "rock",
+      "used"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "PennLive.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "battl",
+      "child",
+      "dad",
+      "fundr",
+      "launc",
+      "legal",
+      "markl",
+      "megha",
+      "porno",
+      "siste",
+      "thoma"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Page Six"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "alway",
+      "ashle",
+      "doesn",
+      "emily",
+      "end",
+      "feel",
+      "like",
+      "more",
+      "paris",
+      "park",
+      "poten",
+      "seaso",
+      "star",
+      "there"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Variety"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "asa",
+      "frisc",
+      "germa",
+      "king",
+      "meet",
+      "off",
+      "plays",
+      "spin",
+      "teddy",
+      "tulsa"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "South China Morning Post"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "billi",
+      "box",
+      "brand",
+      "day",
+      "domes",
+      "dooms",
+      "faste",
+      "half",
+      "offic",
+      "tying"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Deadline"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "about",
+      "canno",
+      "defin",
+      "havin",
+      "karda",
+      "kid",
+      "kim",
+      "nick",
+      "revea",
+      "talki"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2026",
+      "broad",
+      "criti",
+      "deadl",
+      "evans",
+      "greg",
+      "picks",
+      "shows",
+      "theat",
+      "top"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Deadline"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "100",
+      "hours",
+      "just",
+      "milli",
+      "netfl",
+      "part",
+      "score",
+      "serie",
+      "thril",
+      "two",
+      "viewe",
+      "weeks"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "MovieWeb"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "befor",
+      "easy",
+      "glp",
+      "loss",
+      "off",
+      "payta",
+      "pound",
+      "shows",
+      "too",
+      "trish",
+      "video",
+      "weigh"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Page Six"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ahead",
+      "bruce",
+      "chris",
+      "die",
+      "hard",
+      "healt",
+      "share",
+      "star",
+      "updat",
+      "wife",
+      "willi"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The Independent"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "alum",
+      "best",
+      "carve",
+      "celeb",
+      "dana",
+      "him",
+      "impre",
+      "left",
+      "live",
+      "nices",
+      "night",
+      "revea",
+      "satur",
+      "super",
+      "which"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Entertainment Weekly"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "acade",
+      "actin",
+      "alrea",
+      "award",
+      "becau",
+      "class",
+      "going",
+      "jenni",
+      "lawre",
+      "perfe",
+      "refun",
+      "she",
+      "sheri",
+      "taylo",
+      "teen",
+      "years"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Variety"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "aveng",
+      "dooms",
+      "movie",
+      "never",
+      "seen",
+      "start"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Variety"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "000",
+      "angry",
+      "conte",
+      "fail",
+      "fans",
+      "fortu",
+      "pronu",
+      "wheel",
+      "wins"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "TV Insider"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "actio",
+      "bolly",
+      "cloth",
+      "emper",
+      "khan",
+      "king",
+      "revie",
+      "rukh",
+      "shah",
+      "slog"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Variety"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "beaut",
+      "big",
+      "braga",
+      "legen",
+      "ready",
+      "scree",
+      "zelda"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "WWD"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ander",
+      "andy",
+      "cohen",
+      "coope",
+      "eve",
+      "still",
+      "tipsy",
+      "year"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "The New York Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "best",
+      "chris",
+      "famil",
+      "kids",
+      "movie",
+      "netfl",
+      "watch",
+      "whole"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Entertainment Weekly"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'vow",
+      "bianc",
+      "censo",
+      "clari",
+      "kanye",
+      "photo",
+      "renew",
+      "repor",
+      "share",
+      "weddi",
+      "west"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "USA Today"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "count",
+      "episo",
+      "gets",
+      "highe",
+      "pluri",
+      "revea",
+      "seaso",
+      "updat"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "9to5Mac"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "blami",
+      "hair",
+      "irres",
+      "lizzo",
+      "loss",
+      "styli",
+      "trans",
+      "under"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Page Six"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "80th",
+      "birth",
+      "celeb",
+      "feath",
+      "hot",
+      "lucci",
+      "minid",
+      "pink",
+      "susan",
+      "while",
+      "wows"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "InStyle"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "class",
+      "every",
+      "least",
+      "movie",
+      "once",
+      "see",
+      "shoul"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Entertainment Weekly"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "about",
+      "asked",
+      "being",
+      "grey",
+      "jenni",
+      "list",
+      "revea",
+      "she",
+      "sick",
+      "stars",
+      "which"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Page Six"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "aveng",
+      "filmi",
+      "offic",
+      "revea",
+      "sched",
+      "secre",
+      "wars"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Collider"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "alone",
+      "famil",
+      "home",
+      "later",
+      "mccal",
+      "reuni",
+      "stars",
+      "video",
+      "years"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "TV Insider"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "canno",
+      "child",
+      "confe",
+      "inclu",
+      "lifes",
+      "maint",
+      "milli",
+      "month",
+      "nick",
+      "paid",
+      "per"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Los Angeles Times"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "chris",
+      "comin",
+      "day",
+      "frien",
+      "havin",
+      "home",
+      "house",
+      "keanu",
+      "many",
+      "quote",
+      "reeve",
+      "remem"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "TVLine"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'neme",
+      "cast",
+      "exclu",
+      "four",
+      "membe",
+      "not",
+      "retur",
+      "seaso"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Deadline"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2026",
+      "bleac",
+      "exper",
+      "nfl",
+      "picks",
+      "repor",
+      "week"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bleacher Report"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "cedri",
+      "doumb",
+      "fight",
+      "holid",
+      "jake",
+      "live",
+      "paul",
+      "resul",
+      "ring",
+      "round",
+      "today",
+      "updat",
+      "walks"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Yahoo Sports"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bold",
+      "chris",
+      "day",
+      "fanta",
+      "key",
+      "more",
+      "nba",
+      "predi",
+      "stats",
+      "story"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bucky",
+      "delet",
+      "impro",
+      "irvin",
+      "post",
+      "retir",
+      "thing"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NBC Sports"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "afc",
+      "brack",
+      "nfc",
+      "nfl",
+      "odds",
+      "pictu",
+      "playo",
+      "scena",
+      "stand",
+      "week"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bleacher Report"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "16's",
+      "each",
+      "fanta",
+      "game",
+      "lineu",
+      "locks",
+      "playb",
+      "proje",
+      "score",
+      "week"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "allen",
+      "bills",
+      "face",
+      "josh",
+      "nfl's",
+      "one",
+      "red",
+      "tests",
+      "tough",
+      "zone"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Democrat and Chronicle"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bowl",
+      "colle",
+      "footb",
+      "mexic",
+      "odds",
+      "picks",
+      "predi",
+      "tulan",
+      "wyomi"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Covers.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "can",
+      "end",
+      "narra",
+      "put",
+      "rams",
+      "schra",
+      "seaha",
+      "win"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Seattle Sports"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "achil",
+      "divin",
+      "donte",
+      "faste",
+      "histo",
+      "nba",
+      "one",
+      "recov"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "2027",
+      "appro",
+      "early",
+      "expan",
+      "las",
+      "likel",
+      "nba",
+      "seatt",
+      "team",
+      "vegas",
+      "vote"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "USA Today"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "act",
+      "baske",
+      "bruin",
+      "cap",
+      "colle",
+      "inter",
+      "means",
+      "prote",
+      "sport",
+      "ucla"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "247Sports"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ahead",
+      "bears",
+      "big",
+      "packe",
+      "quest",
+      "rival",
+      "showd"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Packers Wire"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "110",
+      "143",
+      "bench",
+      "bulls",
+      "chica",
+      "franc",
+      "inclu",
+      "miami",
+      "point",
+      "recor",
+      "romp",
+      "takea"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Chicago Tribune"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "cap",
+      "commi",
+      "congr",
+      "lette",
+      "manfr",
+      "mlb",
+      "neede",
+      "pirat",
+      "proof",
+      "respo",
+      "rob",
+      "salar",
+      "uses"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Pittsburgh Post-Gazette"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'well",
+      "200k",
+      "ceede",
+      "cowbo",
+      "fined",
+      "lamb",
+      "over'",
+      "upset"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'take",
+      "aikma",
+      "broad",
+      "durin",
+      "excep",
+      "goode",
+      "i've",
+      "nfl's",
+      "roger",
+      "said'",
+      "some",
+      "thing",
+      "troy"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "becom",
+      "champ",
+      "knick",
+      "run",
+      "stren",
+      "weakn",
+      "york"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NBC News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "calli",
+      "comme",
+      "criti",
+      "going",
+      "hokit",
+      "joe",
+      "josh",
+      "miche",
+      "not",
+      "obama",
+      "respo",
+      "rogan"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "MMA Fighting"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "anton",
+      "behin",
+      "brown",
+      "comed",
+      "him",
+      "putti",
+      "stand",
+      "tries",
+      "troub"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'no",
+      "asks",
+      "chart",
+      "deal",
+      "judge",
+      "laker",
+      "lawsu",
+      "liabi",
+      "oblig",
+      "rule",
+      "under"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "colli",
+      "donci",
+      "hachi",
+      "injur",
+      "laker",
+      "lates",
+      "luka",
+      "rui",
+      "star"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bleacher Report"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "'awak",
+      "alert",
+      "dance",
+      "emerg",
+      "follo",
+      "heat",
+      "medic",
+      "miami"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "USA Today"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "about",
+      "could",
+      "decis",
+      "devit",
+      "diffi",
+      "loomi",
+      "mailb",
+      "offse",
+      "patri",
+      "tommy"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Boston Herald"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "amazo",
+      "argum",
+      "arres",
+      "charg",
+      "drive",
+      "gener",
+      "liber",
+      "manag",
+      "phone",
+      "takin",
+      "york"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NBC News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "ankle",
+      "bronc",
+      "clean",
+      "likel",
+      "lineb",
+      "playo",
+      "proce",
+      "singl",
+      "under",
+      "until"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "9NEWS"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "billy",
+      "fame",
+      "fathe",
+      "getti",
+      "hall",
+      "mark",
+      "nomin",
+      "not",
+      "packe",
+      "panda",
+      "quest",
+      "red",
+      "why"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Awful Announcing"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "gets",
+      "hoppe",
+      "mouth",
+      "packe",
+      "teeth",
+      "ty'ro",
+      "use",
+      "vows"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "ESPN"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "compl",
+      "eagle",
+      "futur",
+      "phill",
+      "rule",
+      "seaso"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "NJ.com"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "depar",
+      "exits",
+      "expec",
+      "footb",
+      "porta",
+      "sec",
+      "team",
+      "trans"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "USA Today"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "about",
+      "brain",
+      "caree",
+      "damag",
+      "dusti",
+      "irrev",
+      "livin",
+      "opens",
+      "poiri",
+      "ufc"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Bloody Elbow"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "bring",
+      "cheer",
+      "chris",
+      "costu",
+      "defin",
+      "holid",
+      "kicks",
+      "off",
+      "paige",
+      "spira"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
+      ]
+    }
+  },
+  {
+    "signature": [
+      "colle",
+      "footb",
+      "nfl",
+      "outki",
+      "quart",
+      "retir",
+      "signa",
+      "star"
+    ],
+    "buckets": {
+      "2026-12-24T18:00": [
+        "Fox News"
       ]
     }
   }
